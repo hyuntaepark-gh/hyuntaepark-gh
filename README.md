@@ -81,24 +81,6 @@
 
 ## 🚀 Featured Projects
 
-### 🏬 End-to-End Retail Data Warehouse
-<p align="center">
-  <a href="https://github.com/hyuntaepark-gh/End-To-End-Retail-Data-Warehouse">
-    <img src="./img/retail-data-warehouse.jpg" width="680" alt="Retail Data Warehouse">
-  </a>
-</p>
-
-End-to-end retail warehouse connecting raw operational data, ETL workflows, dimensional modeling, and BI reporting.
-
-- Data ingestion, transformation, and validation
-- Star schema and dimensional data modeling
-- KPI development and analytics-ready data marts
-- Standardized revenue, customer, product, and AOV metrics
-
-**Tech:** Python · SQL · PostgreSQL · ETL · Dimensional Modeling
-
-📁 **[Repository](https://github.com/hyuntaepark-gh/End-To-End-Retail-Data-Warehouse)**
-
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -225,91 +207,6 @@ End-to-end retail warehouse connecting raw operational data, ETL workflows, dime
     </td>
   </tr>
 </table>
-
----
-
-## 🧪 Applied Machine Learning & Research
-> *Deep learning, adversarial robustness, forecasting, and domain modeling experiments.*
-
-| Project | Stack | Focus |
-|---|---|---|
-| 🧬 [IDC Adversarial Robustness](https://github.com/hyuntaepark-gh/IDC-Adversarial-Robustness) | `PyTorch` `XAI` | Deep learning, adversarial attacks, model robustness |
-| 🛡️ [Malware Guard AI](https://github.com/hyuntaepark-gh/Malware-Guard-AI) | `ML` `Python` | Algorithmic malware detection and classification |
-| ⚾ [MLB Statcast Comprehensive Analytics](https://github.com/hyuntaepark-gh/MLB-Statcast-Comprehensive-Analytics) | `Stats` `ML` | Pitch-level analytics, statistical modeling, predictive ML |
-| 🏭 [AI Warehouse Shipment Forecasting](https://github.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting) | `Time-Series` | Operational analytics, uncertainty & decision support |
-| ⚽ [EPL Team Style & Match Prediction](https://github.com/hyuntaepark-gh/EPL-Team-Style-Analysis-Match-Prediction-System) | `PCA` `Clustering` | Unsupervised team-style profiling and match prediction |
-
----
-
-## 📊 Business Analytics & Data Intelligence
-> *Decision-oriented SQL, KPI modeling, BI dashboards, and ERP workflows.*
-
-| Project | Stack | Focus |
-|---|---|---|
-| 📉 [Customer Churn Decision Analytics](https://github.com/hyuntaepark-gh/Customer-Churn-Decision-Analytics) | `Cost-Sensitive ML` | Revenue-optimized retention decision modeling |
-| 🛒 [Olist SQL Analytics](https://github.com/hyuntaepark-gh/Olist-SQL-Analytics) | `PostgreSQL` `SQL` | Cohort retention, funnel & delivery risk KPIs |
-| 📈 [Tableau Visualization Projects](https://github.com/hyuntaepark-gh/Tableau-Visualization-Projects) | `Tableau` `BI` | Interactive dashboards and executive storytelling |
-| 🏢 [SAP S/4HANA Labs](https://github.com/hyuntaepark-gh/SAP-S4HANA-Labs) | `ERP` `SAP` | Enterprise workflows and business operations |
-| ☁️ [AWS SQL Database Analytics](https://github.com/hyuntaepark-gh/AWS-SQL-Database-Analytics) | `AWS` `SQL` | Relational schema design and query analytics |
-
----
-
-<details>
-<summary><strong>📚 Additional Analytics Projects (3)</strong> — <em>Earlier exploratory studies and statistical baselines</em></summary>
-
-<br>
-
-| Project | Stack | Focus |
-|---|---|---|
-| ✈️ [JFK Airport Flight Delay Analysis](https://github.com/hyuntaepark-gh/JFK-Airport-Flight-Delay-Analysis) | `Python` `EDA` | Web scraping and flight delay patterns |
-| ₿ [Bitcoin Price Regression Analysis](https://github.com/hyuntaepark-gh/Bitcoin-Price-Regression-Analysis) | `Regression` | Financial indicators and trend modeling |
-| ⚾ [Moneyball Analysis](https://github.com/hyuntaepark-gh/Moneyball-Analysis) | `Sabermetrics` | Player valuation and statistical baselines |
-
-</details>
-
-### 🧠 AI Executive KPI Intelligence Micro-SaaS
-AI-powered analytics backend turning KPI shifts and business questions into SQL-backed driver analysis and executive briefs.
-
-- SQL-driven KPI and business driver analysis
-- Anomaly detection and risk identification
-- AI-assisted executive reporting
-- REST APIs, async jobs, and containerized infrastructure
-
-**Tech:** Python · FastAPI · PostgreSQL · Docker · LLM Integration
-
-📁 **[Repository](https://github.com/hyuntaepark-gh/AI-Executive-KPI-Intelligence-Micro-SaaS)**
-
----
-
-### ⚾ Baseball Live Analytics
-<p align="center">
-  <a href="https://baseball-live-analytics.onrender.com/">
-    <img src="./img/baseball-live-analytics.jpg" width="680" alt="Baseball Live Analytics">
-  </a>
-</p>
-
-Full-stack MLB analytics platform combining live game tracking, player/team intelligence, and transaction feeds.
-
-- Live pitch-by-pitch game analytics
-- Player, roster, and performance insights
-- Trade and transaction tracking
-- API-driven data integration and interactive UI
-
-**Tech:** Python · FastAPI · PostgreSQL · React · REST APIs
-
-🔴 **[Live Demo](https://baseball-live-analytics.onrender.com/)**
-
----
-
-### 🔬 Advanced LLM Scientific Research System
-
-Literature research system combining hybrid retrieval, RAG, and evidence-grounded comparison workflows.
-
-- Hybrid retrieval (BM25, TF-IDF, semantic ranking) & paper/citation comparison
-- Evidence verification and reproducible evaluation pipelines
-- **Tech:** Python · RAG · Information Retrieval · LLM · Research Evaluation
-
-📁 **[Repository](https://github.com/hyuntaepark-gh/Advanced-LLM-Scientific-Research-System)**
 
 ---
 
