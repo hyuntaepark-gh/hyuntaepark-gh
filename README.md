@@ -250,22 +250,27 @@
 
 ---
 
-## 🧪 Applied Machine Learning & Research
-> *Deep learning, adversarial robustness, forecasting, and domain modeling experiments.*
+<details>
+<summary><strong>🧪 Applied Machine Learning & Research</strong> — <em>Deep learning, adversarial robustness, forecasting, and domain modeling experiments</em></summary>
+
+<br>
 
 | Project | Stack | Focus |
 | :--- | :--- | :--- |
-| 🧬 [IDC Adversarial Robustness](https://github.com/hyuntaepark-gh/IDC-Adversarial-Robustness) | `PyTorch` `XAI` | Deep learning, adversarial attacks, model robustness |
 | 🏭 [Warehouse Shipment Forecasting](https://github.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting) | `Time-Series` | Operational analytics, uncertainty & decision support |
 | 🛡️ [Malware Guard AI](https://github.com/hyuntaepark-gh/Malware-Guard-AI) | `Python` `ML` | Algorithmic malware detection and classification |
 | ⚾ [MLB Statcast Analytics](https://github.com/hyuntaepark-gh/MLB-Statcast-Comprehensive-Analytics) | `Stats` `ML` | Pitch-level analytics, statistical modeling, predictive ML |
 | ⚽ [EPL Team Style & Prediction](https://github.com/hyuntaepark-gh/EPL-Team-Style-Analysis-Match-Prediction-System) | `PCA` `K-Means` | Unsupervised team-style profiling and match prediction |
 | 🔬 [Applied AI Research Lab](https://github.com/hyuntaepark-gh/Applied-AI-Research-Lab) | `PyTorch` `NLP` | Applied AI experiments, paper reviews, and prototypes |
 
+</details>
+
 ---
 
-## 📊 Business Analytics & Data Intelligence
-> *Decision-oriented SQL, KPI modeling, BI dashboards, and ERP workflows.*
+<details>
+<summary><strong>📊 Business Analytics & Data Intelligence</strong> — <em>Decision-oriented SQL, KPI modeling, BI dashboards, and ERP workflows</em></summary>
+
+<br>
 
 | Project | Stack | Focus |
 | :--- | :--- | :--- |
@@ -274,6 +279,8 @@
 | ☁️ [AWS SQL Database Analytics](https://github.com/hyuntaepark-gh/AWS-SQL-Database-Analytics) | `AWS` `SQL` | Relational schema design and query analytics |
 | 📈 [Tableau Visualization Projects](https://github.com/hyuntaepark-gh/Tableau-Visualization-Projects) | `Tableau` `BI` | Interactive dashboards and executive storytelling |
 | 🏢 [SAP S/4HANA Labs](https://github.com/hyuntaepark-gh/SAP-S4HANA-Labs) | `SAP` `ERP` | Enterprise workflows and business operations |
+
+</details>
 
 ---
 
