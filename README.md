@@ -256,10 +256,11 @@
 | Project | Stack | Focus |
 | :--- | :--- | :--- |
 | 🧬 [IDC Adversarial Robustness](https://github.com/hyuntaepark-gh/IDC-Adversarial-Robustness) | `PyTorch` `XAI` | Deep learning, adversarial attacks, model robustness |
+| 🏭 [Warehouse Shipment Forecasting](https://github.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting) | `Time-Series` | Operational analytics, uncertainty & decision support |
 | 🛡️ [Malware Guard AI](https://github.com/hyuntaepark-gh/Malware-Guard-AI) | `Python` `ML` | Algorithmic malware detection and classification |
 | ⚾ [MLB Statcast Analytics](https://github.com/hyuntaepark-gh/MLB-Statcast-Comprehensive-Analytics) | `Stats` `ML` | Pitch-level analytics, statistical modeling, predictive ML |
-| 🏭 [Warehouse Shipment Forecasting](https://github.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting) | `Time-Series` | Operational analytics, uncertainty & decision support |
 | ⚽ [EPL Team Style & Prediction](https://github.com/hyuntaepark-gh/EPL-Team-Style-Analysis-Match-Prediction-System) | `PCA` `K-Means` | Unsupervised team-style profiling and match prediction |
+| 🔬 [Applied AI Research Lab](https://github.com/hyuntaepark-gh/Applied-AI-Research-Lab) | `PyTorch` `NLP` | Applied AI experiments, paper reviews, and prototypes |
 
 ---
 
@@ -270,9 +271,9 @@
 | :--- | :--- | :--- |
 | 📉 [Churn Decision Analytics](https://github.com/hyuntaepark-gh/Customer-Churn-Decision-Analytics) | `Cost-ML` `Python` | Revenue-optimized retention decision modeling |
 | 🛒 [Olist SQL Analytics](https://github.com/hyuntaepark-gh/Olist-SQL-Analytics) | `PostgreSQL` `SQL` | Cohort retention, funnel & delivery risk KPIs |
+| ☁️ [AWS SQL Database Analytics](https://github.com/hyuntaepark-gh/AWS-SQL-Database-Analytics) | `AWS` `SQL` | Relational schema design and query analytics |
 | 📈 [Tableau Visualization Projects](https://github.com/hyuntaepark-gh/Tableau-Visualization-Projects) | `Tableau` `BI` | Interactive dashboards and executive storytelling |
 | 🏢 [SAP S/4HANA Labs](https://github.com/hyuntaepark-gh/SAP-S4HANA-Labs) | `SAP` `ERP` | Enterprise workflows and business operations |
-| ☁️ [AWS SQL Database Analytics](https://github.com/hyuntaepark-gh/AWS-SQL-Database-Analytics) | `AWS` `SQL` | Relational schema design and query analytics |
 
 ---
 
