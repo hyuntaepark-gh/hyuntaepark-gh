@@ -256,74 +256,149 @@
 <br>
 
 ### 🏭 Warehouse Shipment Forecasting
-- **Summary:** Operational analytics, uncertainty & decision support for shipment demand.
-- **Highlights:** Multi-horizon demand forecasting, uncertainty intervals, risk-aware allocation.
-- **Stack:** `Time-Series` `Python`
-- [Repository](https://github.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting)
 
-<details>
-<summary>Details & Preview</summary>
-
-- **Scope:** Pipeline structure, baseline vs. forecast comparisons, error diagnostics.
-- **Preview:** *(Add screenshot path here, e.g. `![Warehouse Forecasting Preview](https://github.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting)` or `assets/warehouse-forecasting.png`)*
-
-</details>
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/TIME--SERIES-1D4ED8?style=flat-square" alt="Time-Series">
+        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
+      </p>
+      <p>Operational analytics, uncertainty &amp; decision support for shipment demand.</p>
+      <ul>
+        <li>Multi-horizon shipment demand forecasting</li>
+        <li>Uncertainty intervals and inventory risk signals</li>
+        <li>Decision-support evaluation metrics</li>
+      </ul>
+      <p><code>Time-Series</code> <code>Python</code> <code>Forecasting</code></p>
+      <a href="https://github.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting">
+        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+    </td>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting">
+        <img src="./img/warehouse-forecasting.jpg" width="100%" alt="Warehouse Shipment Forecasting Preview">
+      </a>
+    </td>
+  </tr>
+</table>
 
 ### 🛡️ Malware Guard AI
-- **Summary:** Algorithmic malware detection and classification workflow.
-- **Highlights:** Feature extraction, supervised baselines, false-positive trade-off review.
-- **Stack:** `Python` `ML`
-- [Repository](https://github.com/hyuntaepark-gh/Malware-Guard-AI)
 
-<details>
-<summary>Details & Preview</summary>
-
-- **Scope:** Dataset preprocessing, model evaluation metrics, reproducible scripts.
-- **Preview:** *(Add screenshot path here)*
-
-</details>
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/ML%20SECURITY-1D4ED8?style=flat-square" alt="ML Security">
+        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
+      </p>
+      <p>Algorithmic malware detection and classification workflow.</p>
+      <ul>
+        <li>Feature extraction and supervised baselines</li>
+        <li>Model comparison and false-positive trade-off review</li>
+        <li>Reproducible evaluation workflow</li>
+      </ul>
+      <p><code>Python</code> <code>ML</code> <code>Classification</code></p>
+      <a href="https://github.com/hyuntaepark-gh/Malware-Guard-AI">
+        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+    </td>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/Malware-Guard-AI">
+        <img src="./img/malware-guard-ai.jpg" width="100%" alt="Malware Guard AI Preview">
+      </a>
+    </td>
+  </tr>
+</table>
 
 ### ⚾ MLB Statcast Analytics
-- **Summary:** Pitch-level analytics, statistical modeling, and predictive ML.
-- **Highlights:** Pitch movement/velocity profiling, outcome modeling, comparative reports.
-- **Stack:** `Stats` `ML`
-- [Repository](https://github.com/hyuntaepark-gh/MLB-Statcast-Comprehensive-Analytics)
 
-<details>
-<summary>Details & Preview</summary>
-
-- **Scope:** Statcast feature engineering, distribution checks, model summaries.
-- **Preview:** *(Add screenshot path here)*
-
-</details>
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/SPORTS%20ANALYTICS-1D4ED8?style=flat-square" alt="Sports Analytics">
+        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
+      </p>
+      <p>Pitch-level analytics, statistical modeling, and predictive ML.</p>
+      <ul>
+        <li>Pitch movement and velocity profiling</li>
+        <li>Outcome modeling and comparative reports</li>
+        <li>Statcast feature engineering pipelines</li>
+      </ul>
+      <p><code>Stats</code> <code>ML</code> <code>Python</code></p>
+      <a href="https://github.com/hyuntaepark-gh/MLB-Statcast-Comprehensive-Analytics">
+        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+    </td>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/MLB-Statcast-Comprehensive-Analytics">
+        <img src="./img/mlb-statcast.jpg" width="100%" alt="MLB Statcast Analytics Preview">
+      </a>
+    </td>
+  </tr>
+</table>
 
 ### ⚽ EPL Team Style & Prediction
-- **Summary:** Unsupervised team-style profiling and match prediction.
-- **Highlights:** Dimensionality reduction, tactical clustering, match outcome evaluation.
-- **Stack:** `PCA` `K-Means`
-- [Repository](https://github.com/hyuntaepark-gh/EPL-Team-Style-Analysis-Match-Prediction-System)
 
-<details>
-<summary>Details & Preview</summary>
-
-- **Scope:** Cluster interpretation, feature loadings, prediction validation.
-- **Preview:** *(Add screenshot path here)*
-
-</details>
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/UNSUPERVISED%20ML-1D4ED8?style=flat-square" alt="Unsupervised ML">
+        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
+      </p>
+      <p>Unsupervised team-style profiling and match prediction.</p>
+      <ul>
+        <li>Dimensionality reduction with PCA</li>
+        <li>Tactical archetype clustering via K-Means</li>
+        <li>Match outcome modeling and validation</li>
+      </ul>
+      <p><code>PCA</code> <code>K-Means</code> <code>Python</code></p>
+      <a href="https://github.com/hyuntaepark-gh/EPL-Team-Style-Analysis-Match-Prediction-System">
+        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+    </td>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/EPL-Team-Style-Analysis-Match-Prediction-System">
+        <img src="./img/epl-team-style.jpg" width="100%" alt="EPL Team Style & Prediction Preview">
+      </a>
+    </td>
+  </tr>
+</table>
 
 ### 🔬 Applied AI Research Lab
-- **Summary:** Applied AI experiments, paper reviews, and prototypes.
-- **Highlights:** Research notes, PyTorch/NLP trials, reproducible experiment layout.
-- **Stack:** `PyTorch` `NLP`
-- [Repository](https://github.com/hyuntaepark-gh/Applied-AI-Research-Lab)
 
-<details>
-<summary>Details & Preview</summary>
-
-- **Scope:** Reading logs, ablation notes, prototype code pointers.
-- **Preview:** *(Add screenshot path here)*
-
-</details>
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/RESEARCH%20LAB-1D4ED8?style=flat-square" alt="Research Lab">
+        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
+      </p>
+      <p>Applied AI experiments, paper reviews, and prototypes.</p>
+      <ul>
+        <li>Literature notes and hypothesis testing</li>
+        <li>PyTorch and NLP model prototyping</li>
+        <li>Reproducible experiment structure</li>
+      </ul>
+      <p><code>PyTorch</code> <code>NLP</code> <code>Research</code></p>
+      <a href="https://github.com/hyuntaepark-gh/Applied-AI-Research-Lab">
+        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+    </td>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/Applied-AI-Research-Lab">
+        <img src="./img/applied-ai-lab.jpg" width="100%" alt="Applied AI Research Lab Preview">
+      </a>
+    </td>
+  </tr>
+</table>
 
 </details>
 
@@ -335,74 +410,149 @@
 <br>
 
 ### 📉 Churn Decision Analytics
-- **Summary:** Revenue-optimized retention decision modeling.
-- **Highlights:** Cost-sensitive scoring, threshold tuning for expected retention value.
-- **Stack:** `Cost-ML` `Python`
-- [Repository](https://github.com/hyuntaepark-gh/Customer-Churn-Decision-Analytics)
 
-<details>
-<summary>Details & Preview</summary>
-
-- **Scope:** Decision matrix assumptions, segment prioritization, sensitivity checks.
-- **Preview:** *(Add screenshot path here)*
-
-</details>
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/DECISION%20ML-1D4ED8?style=flat-square" alt="Decision ML">
+        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
+      </p>
+      <p>Revenue-optimized retention decision modeling.</p>
+      <ul>
+        <li>Cost-sensitive churn probability scoring</li>
+        <li>Expected value and ROI threshold tuning</li>
+        <li>Actionable customer segment targeting</li>
+      </ul>
+      <p><code>Cost-ML</code> <code>Python</code></p>
+      <a href="https://github.com/hyuntaepark-gh/Customer-Churn-Decision-Analytics">
+        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+    </td>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/Customer-Churn-Decision-Analytics">
+        <img src="./img/churn-decision.jpg" width="100%" alt="Churn Decision Analytics Preview">
+      </a>
+    </td>
+  </tr>
+</table>
 
 ### 🛒 Olist SQL Analytics
-- **Summary:** Cohort retention, funnel & delivery risk KPIs.
-- **Highlights:** Multi-table SQL aggregations, repeat-purchase cohorts, SLA delay tracking.
-- **Stack:** `PostgreSQL` `SQL`
-- [Repository](https://github.com/hyuntaepark-gh/Olist-SQL-Analytics)
 
-<details>
-<summary>Details & Preview</summary>
-
-- **Scope:** Schema joins, KPI definitions, operational bottlenecks.
-- **Preview:** *(Add screenshot path here)*
-
-</details>
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/SQL%20ANALYTICS-1D4ED8?style=flat-square" alt="SQL Analytics">
+        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
+      </p>
+      <p>Cohort retention, funnel &amp; delivery risk KPIs.</p>
+      <ul>
+        <li>Multi-table PostgreSQL analytical queries</li>
+        <li>Repeat purchase cohorts and conversion funnels</li>
+        <li>Fulfillment delay and SLA risk tracking</li>
+      </ul>
+      <p><code>PostgreSQL</code> <code>SQL</code></p>
+      <a href="https://github.com/hyuntaepark-gh/Olist-SQL-Analytics">
+        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+    </td>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/Olist-SQL-Analytics">
+        <img src="./img/olist-sql.jpg" width="100%" alt="Olist SQL Analytics Preview">
+      </a>
+    </td>
+  </tr>
+</table>
 
 ### ☁️ AWS SQL Database Analytics
-- **Summary:** Relational schema design and query analytics.
-- **Highlights:** Normalized tables, indexing/query review, reporting views.
-- **Stack:** `AWS` `SQL`
-- [Repository](https://github.com/hyuntaepark-gh/AWS-SQL-Database-Analytics)
 
-<details>
-<summary>Details & Preview</summary>
-
-- **Scope:** Cloud DB setup notes, query plans, analytical extracts.
-- **Preview:** *(Add screenshot path here)*
-
-</details>
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/CLOUD%20SQL-1D4ED8?style=flat-square" alt="Cloud SQL">
+        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
+      </p>
+      <p>Relational schema design and query analytics.</p>
+      <ul>
+        <li>Cloud-hosted relational data modeling</li>
+        <li>Indexing and analytical query optimization</li>
+        <li>Reporting-ready KPI aggregations</li>
+      </ul>
+      <p><code>AWS</code> <code>SQL</code></p>
+      <a href="https://github.com/hyuntaepark-gh/AWS-SQL-Database-Analytics">
+        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+    </td>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/AWS-SQL-Database-Analytics">
+        <img src="./img/aws-sql.jpg" width="100%" alt="AWS SQL Database Analytics Preview">
+      </a>
+    </td>
+  </tr>
+</table>
 
 ### 📈 Tableau Visualization Projects
-- **Summary:** Interactive dashboards and executive storytelling.
-- **Highlights:** KPI drill-downs, filters/parameters, stakeholder-ready layouts.
-- **Stack:** `Tableau` `BI`
-- [Repository](https://github.com/hyuntaepark-gh/Tableau-Visualization-Projects)
 
-<details>
-<summary>Details & Preview</summary>
-
-- **Scope:** Dashboard views, metric glossary, exportable visual notes.
-- **Preview:** *(Add screenshot path here)*
-
-</details>
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/BI%20DASHBOARDS-1D4ED8?style=flat-square" alt="BI Dashboards">
+        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
+      </p>
+      <p>Interactive dashboards and executive storytelling.</p>
+      <ul>
+        <li>KPI drill-downs and parameter controls</li>
+        <li>Visual hierarchy for stakeholder reviews</li>
+        <li>Cross-domain BI reporting templates</li>
+      </ul>
+      <p><code>Tableau</code> <code>BI</code></p>
+      <a href="https://github.com/hyuntaepark-gh/Tableau-Visualization-Projects">
+        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+    </td>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/Tableau-Visualization-Projects">
+        <img src="./img/tableau-projects.jpg" width="100%" alt="Tableau Visualization Projects Preview">
+      </a>
+    </td>
+  </tr>
+</table>
 
 ### 🏢 SAP S/4HANA Labs
-- **Summary:** Enterprise workflows and business operations.
-- **Highlights:** End-to-end ERP process mapping and operational labs.
-- **Stack:** `SAP` `ERP`
-- [Repository](https://github.com/hyuntaepark-gh/SAP-S4HANA-Labs)
 
-<details>
-<summary>Details & Preview</summary>
-
-- **Scope:** Module flows, master/transactional data notes, lab takeaways.
-- **Preview:** *(Add screenshot path here)*
-
-</details>
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/ERP%20LABS-1D4ED8?style=flat-square" alt="ERP Labs">
+        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
+      </p>
+      <p>Enterprise workflows and business operations.</p>
+      <ul>
+        <li>End-to-end ERP process walkthroughs</li>
+        <li>Master and transactional data flow mapping</li>
+        <li>Operational reporting alignment</li>
+      </ul>
+      <p><code>SAP</code> <code>ERP</code></p>
+      <a href="https://github.com/hyuntaepark-gh/SAP-S4HANA-Labs">
+        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+    </td>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/SAP-S4HANA-Labs">
+        <img src="./img/sap-s4hana-labs.jpg" width="100%" alt="SAP S/4HANA Labs Preview">
+      </a>
+    </td>
+  </tr>
+</table>
 
 </details>
 
@@ -414,45 +564,87 @@
 <br>
 
 ### ✈️ JFK Flight Delay Analysis
-- **Summary:** Web scraping and flight delay patterns.
-- **Highlights:** Delay distributions, carrier/route comparisons.
-- **Stack:** `Python` `EDA`
-- [Repository](https://github.com/hyuntaepark-gh/JFK-Airport-Flight-Delay-Analysis)
 
-<details>
-<summary>Details & Preview</summary>
-
-- **Scope:** Collection notes, outlier checks, summary charts.
-- **Preview:** *(Add screenshot path here)*
-
-</details>
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/EDA%20%26%20SCRAPING-1D4ED8?style=flat-square" alt="EDA & Scraping">
+        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/REFERENCE-15803D?style=flat-square" alt="Reference">
+      </p>
+      <p>Web scraping and flight delay patterns.</p>
+      <ul>
+        <li>Delay distribution and carrier comparisons</li>
+        <li>Seasonal and route-level exploratory checks</li>
+      </ul>
+      <p><code>Python</code> <code>EDA</code></p>
+      <a href="https://github.com/hyuntaepark-gh/JFK-Airport-Flight-Delay-Analysis">
+        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+    </td>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/JFK-Airport-Flight-Delay-Analysis">
+        <img src="./img/jfk-flight-delay.jpg" width="100%" alt="JFK Flight Delay Analysis Preview">
+      </a>
+    </td>
+  </tr>
+</table>
 
 ### ₿ Bitcoin Price Regression
-- **Summary:** Financial indicators and trend modeling.
-- **Highlights:** Lagged indicators, baseline regression diagnostics.
-- **Stack:** `Regression`
-- [Repository](https://github.com/hyuntaepark-gh/Bitcoin-Price-Regression-Analysis)
 
-<details>
-<summary>Details & Preview</summary>
-
-- **Scope:** Feature set, residual checks, baseline limitations.
-- **Preview:** *(Add screenshot path here)*
-
-</details>
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/REGRESSION-1D4ED8?style=flat-square" alt="Regression">
+        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/REFERENCE-15803D?style=flat-square" alt="Reference">
+      </p>
+      <p>Financial indicators and trend modeling.</p>
+      <ul>
+        <li>Lagged indicators and baseline regression</li>
+        <li>Residual diagnostics and limitation review</li>
+      </ul>
+      <p><code>Regression</code> <code>Python</code></p>
+      <a href="https://github.com/hyuntaepark-gh/Bitcoin-Price-Regression-Analysis">
+        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+    </td>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/Bitcoin-Price-Regression-Analysis">
+        <img src="./img/bitcoin-regression.jpg" width="100%" alt="Bitcoin Price Regression Preview">
+      </a>
+    </td>
+  </tr>
+</table>
 
 ### ⚾ Moneyball Analysis
-- **Summary:** Player valuation and statistical baselines.
-- **Highlights:** Efficiency metrics vs. payroll trade-offs.
-- **Stack:** `Sabermetrics`
-- [Repository](https://github.com/hyuntaepark-gh/Moneyball-Analysis)
 
-<details>
-<summary>Details & Preview</summary>
-
-- **Scope:** Historical comparisons, metric definitions, baseline takeaways.
-- **Preview:** *(Add screenshot path here)*
-
-</details>
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/SABERMETRICS-1D4ED8?style=flat-square" alt="Sabermetrics">
+        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/REFERENCE-15803D?style=flat-square" alt="Reference">
+      </p>
+      <p>Player valuation and statistical baselines.</p>
+      <ul>
+        <li>Efficiency metrics vs. payroll trade-offs</li>
+        <li>Historical baseline comparisons</li>
+      </ul>
+      <p><code>Sabermetrics</code> <code>Analytics</code></p>
+      <a href="https://github.com/hyuntaepark-gh/Moneyball-Analysis">
+        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+    </td>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/Moneyball-Analysis">
+        <img src="./img/moneyball-analysis.jpg" width="100%" alt="Moneyball Analysis Preview">
+      </a>
+    </td>
+  </tr>
+</table>
 
 </details>
