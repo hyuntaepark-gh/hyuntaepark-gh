@@ -132,6 +132,142 @@ End-to-end retail warehouse connecting raw operational data, ETL workflows, dime
 ---
 
 ### 🧠 AI Executive KPI Intelligence Micro-SaaS
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/AI%20ANALYTICS-1D4ED8?style=flat-square" alt="AI Analytics">
+        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
+      </p>
+      <p>AI-powered analytics backend turning KPI shifts and business questions into SQL-backed driver analysis and executive briefs.</p>
+      <ul>
+        <li>SQL-driven KPI and business driver analysis</li>
+        <li>Anomaly detection and risk identification</li>
+        <li>AI-assisted executive reporting</li>
+        <li>REST APIs, async jobs, and containerized infrastructure</li>
+      </ul>
+      <p>
+        <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Docker</code> <code>LLM</code>
+      </p>
+      <a href="https://github.com/hyuntaepark-gh/AI-Executive-KPI-Intelligence-Micro-SaaS">
+        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+    </td>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/AI-Executive-KPI-Intelligence-Micro-SaaS">
+        <img src="./img/kpi-intelligence.jpg" width="100%" alt="AI Executive KPI Intelligence Preview">
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### ⚾ Baseball Live Analytics
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/FULL--STACK%20DATA%20PRODUCT-1D4ED8?style=flat-square" alt="Full-Stack Data Product">
+        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
+      </p>
+      <p>Full-stack MLB analytics platform combining live game tracking, player/team intelligence, and transaction feeds.</p>
+      <ul>
+        <li>Live pitch-by-pitch game analytics</li>
+        <li>Player, roster, and performance insights</li>
+        <li>Trade and transaction tracking</li>
+        <li>API-driven data integration and interactive UI</li>
+      </ul>
+      <p>
+        <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>React</code> <code>REST APIs</code>
+      </p>
+      <a href="https://baseball-live-analytics.onrender.com/">
+        <img src="https://img.shields.io/badge/LIVE%20DEMO%20%E2%86%97-DC2626?style=for-the-badge" alt="Live Demo">
+      </a>
+    </td>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://baseball-live-analytics.onrender.com/">
+        <img src="./img/baseball-live-analytics.jpg" width="100%" alt="Baseball Live Analytics Preview">
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🔬 Advanced LLM Scientific Research System
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/APPLIED%20AI%20%2F%20RAG-1D4ED8?style=flat-square" alt="Applied AI / RAG">
+        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
+      </p>
+      <p>Literature research system combining hybrid retrieval, RAG, and evidence-grounded comparison workflows.</p>
+      <ul>
+        <li>Hybrid retrieval (BM25, TF-IDF, semantic ranking) &amp; paper/citation comparison</li>
+        <li>Evidence verification and reproducible evaluation pipelines</li>
+      </ul>
+      <p>
+        <code>Python</code> <code>RAG</code> <code>Information Retrieval</code> <code>LLM</code> <code>Evaluation</code>
+      </p>
+      <a href="https://github.com/hyuntaepark-gh/Advanced-LLM-Scientific-Research-System">
+        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+    </td>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/Advanced-LLM-Scientific-Research-System">
+        <img src="./img/llm-research-system.jpg" width="100%" alt="Advanced LLM Scientific Research System Preview">
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🧪 Applied Machine Learning & Research
+> *Deep learning, adversarial robustness, forecasting, and domain modeling experiments.*
+
+| Project | Stack | Focus |
+|---|---|---|
+| 🧬 [IDC Adversarial Robustness](https://github.com/hyuntaepark-gh/IDC-Adversarial-Robustness) | `PyTorch` `XAI` | Deep learning, adversarial attacks, model robustness |
+| 🛡️ [Malware Guard AI](https://github.com/hyuntaepark-gh/Malware-Guard-AI) | `ML` `Python` | Algorithmic malware detection and classification |
+| ⚾ [MLB Statcast Comprehensive Analytics](https://github.com/hyuntaepark-gh/MLB-Statcast-Comprehensive-Analytics) | `Stats` `ML` | Pitch-level analytics, statistical modeling, predictive ML |
+| 🏭 [AI Warehouse Shipment Forecasting](https://github.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting) | `Time-Series` | Operational analytics, uncertainty & decision support |
+| ⚽ [EPL Team Style & Match Prediction](https://github.com/hyuntaepark-gh/EPL-Team-Style-Analysis-Match-Prediction-System) | `PCA` `Clustering` | Unsupervised team-style profiling and match prediction |
+
+---
+
+## 📊 Business Analytics & Data Intelligence
+> *Decision-oriented SQL, KPI modeling, BI dashboards, and ERP workflows.*
+
+| Project | Stack | Focus |
+|---|---|---|
+| 📉 [Customer Churn Decision Analytics](https://github.com/hyuntaepark-gh/Customer-Churn-Decision-Analytics) | `Cost-Sensitive ML` | Revenue-optimized retention decision modeling |
+| 🛒 [Olist SQL Analytics](https://github.com/hyuntaepark-gh/Olist-SQL-Analytics) | `PostgreSQL` `SQL` | Cohort retention, funnel & delivery risk KPIs |
+| 📈 [Tableau Visualization Projects](https://github.com/hyuntaepark-gh/Tableau-Visualization-Projects) | `Tableau` `BI` | Interactive dashboards and executive storytelling |
+| 🏢 [SAP S/4HANA Labs](https://github.com/hyuntaepark-gh/SAP-S4HANA-Labs) | `ERP` `SAP` | Enterprise workflows and business operations |
+| ☁️ [AWS SQL Database Analytics](https://github.com/hyuntaepark-gh/AWS-SQL-Database-Analytics) | `AWS` `SQL` | Relational schema design and query analytics |
+
+---
+
+<details>
+<summary><strong>📚 Additional Analytics Projects (3)</strong> — <em>Earlier exploratory studies and statistical baselines</em></summary>
+
+<br>
+
+| Project | Stack | Focus |
+|---|---|---|
+| ✈️ [JFK Airport Flight Delay Analysis](https://github.com/hyuntaepark-gh/JFK-Airport-Flight-Delay-Analysis) | `Python` `EDA` | Web scraping and flight delay patterns |
+| ₿ [Bitcoin Price Regression Analysis](https://github.com/hyuntaepark-gh/Bitcoin-Price-Regression-Analysis) | `Regression` | Financial indicators and trend modeling |
+| ⚾ [Moneyball Analysis](https://github.com/hyuntaepark-gh/Moneyball-Analysis) | `Sabermetrics` | Player valuation and statistical baselines |
+
+</details>
+
+### 🧠 AI Executive KPI Intelligence Micro-SaaS
 AI-powered analytics backend turning KPI shifts and business questions into SQL-backed driver analysis and executive briefs.
 
 - SQL-driven KPI and business driver analysis
