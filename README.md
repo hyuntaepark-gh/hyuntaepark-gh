@@ -255,13 +255,75 @@
 
 <br>
 
-| Project | Stack | Focus |
-| :--- | :--- | :--- |
-| 🏭 [Warehouse Shipment Forecasting](https://github.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting) | `Time-Series` | Operational analytics, uncertainty & decision support |
-| 🛡️ [Malware Guard AI](https://github.com/hyuntaepark-gh/Malware-Guard-AI) | `Python` `ML` | Algorithmic malware detection and classification |
-| ⚾ [MLB Statcast Analytics](https://github.com/hyuntaepark-gh/MLB-Statcast-Comprehensive-Analytics) | `Stats` `ML` | Pitch-level analytics, statistical modeling, predictive ML |
-| ⚽ [EPL Team Style & Prediction](https://github.com/hyuntaepark-gh/EPL-Team-Style-Analysis-Match-Prediction-System) | `PCA` `K-Means` | Unsupervised team-style profiling and match prediction |
-| 🔬 [Applied AI Research Lab](https://github.com/hyuntaepark-gh/Applied-AI-Research-Lab) | `PyTorch` `NLP` | Applied AI experiments, paper reviews, and prototypes |
+### 🏭 Warehouse Shipment Forecasting
+- **Summary:** Operational analytics, uncertainty & decision support for shipment demand.
+- **Highlights:** Multi-horizon demand forecasting, uncertainty intervals, risk-aware allocation.
+- **Stack:** `Time-Series` `Python`
+- [Repository](https://github.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting)
+
+<details>
+<summary>Details & Preview</summary>
+
+- **Scope:** Pipeline structure, baseline vs. forecast comparisons, error diagnostics.
+- **Preview:** *(Add screenshot path here, e.g. `![Warehouse Forecasting Preview](https://github.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting)` or `assets/warehouse-forecasting.png`)*
+
+</details>
+
+### 🛡️ Malware Guard AI
+- **Summary:** Algorithmic malware detection and classification workflow.
+- **Highlights:** Feature extraction, supervised baselines, false-positive trade-off review.
+- **Stack:** `Python` `ML`
+- [Repository](https://github.com/hyuntaepark-gh/Malware-Guard-AI)
+
+<details>
+<summary>Details & Preview</summary>
+
+- **Scope:** Dataset preprocessing, model evaluation metrics, reproducible scripts.
+- **Preview:** *(Add screenshot path here)*
+
+</details>
+
+### ⚾ MLB Statcast Analytics
+- **Summary:** Pitch-level analytics, statistical modeling, and predictive ML.
+- **Highlights:** Pitch movement/velocity profiling, outcome modeling, comparative reports.
+- **Stack:** `Stats` `ML`
+- [Repository](https://github.com/hyuntaepark-gh/MLB-Statcast-Comprehensive-Analytics)
+
+<details>
+<summary>Details & Preview</summary>
+
+- **Scope:** Statcast feature engineering, distribution checks, model summaries.
+- **Preview:** *(Add screenshot path here)*
+
+</details>
+
+### ⚽ EPL Team Style & Prediction
+- **Summary:** Unsupervised team-style profiling and match prediction.
+- **Highlights:** Dimensionality reduction, tactical clustering, match outcome evaluation.
+- **Stack:** `PCA` `K-Means`
+- [Repository](https://github.com/hyuntaepark-gh/EPL-Team-Style-Analysis-Match-Prediction-System)
+
+<details>
+<summary>Details & Preview</summary>
+
+- **Scope:** Cluster interpretation, feature loadings, prediction validation.
+- **Preview:** *(Add screenshot path here)*
+
+</details>
+
+### 🔬 Applied AI Research Lab
+- **Summary:** Applied AI experiments, paper reviews, and prototypes.
+- **Highlights:** Research notes, PyTorch/NLP trials, reproducible experiment layout.
+- **Stack:** `PyTorch` `NLP`
+- [Repository](https://github.com/hyuntaepark-gh/Applied-AI-Research-Lab)
+
+<details>
+<summary>Details & Preview</summary>
+
+- **Scope:** Reading logs, ablation notes, prototype code pointers.
+- **Preview:** *(Add screenshot path here)*
+
+</details>
 
 </details>
 
@@ -272,13 +334,75 @@
 
 <br>
 
-| Project | Stack | Focus |
-| :--- | :--- | :--- |
-| 📉 [Churn Decision Analytics](https://github.com/hyuntaepark-gh/Customer-Churn-Decision-Analytics) | `Cost-ML` `Python` | Revenue-optimized retention decision modeling |
-| 🛒 [Olist SQL Analytics](https://github.com/hyuntaepark-gh/Olist-SQL-Analytics) | `PostgreSQL` `SQL` | Cohort retention, funnel & delivery risk KPIs |
-| ☁️ [AWS SQL Database Analytics](https://github.com/hyuntaepark-gh/AWS-SQL-Database-Analytics) | `AWS` `SQL` | Relational schema design and query analytics |
-| 📈 [Tableau Visualization Projects](https://github.com/hyuntaepark-gh/Tableau-Visualization-Projects) | `Tableau` `BI` | Interactive dashboards and executive storytelling |
-| 🏢 [SAP S/4HANA Labs](https://github.com/hyuntaepark-gh/SAP-S4HANA-Labs) | `SAP` `ERP` | Enterprise workflows and business operations |
+### 📉 Churn Decision Analytics
+- **Summary:** Revenue-optimized retention decision modeling.
+- **Highlights:** Cost-sensitive scoring, threshold tuning for expected retention value.
+- **Stack:** `Cost-ML` `Python`
+- [Repository](https://github.com/hyuntaepark-gh/Customer-Churn-Decision-Analytics)
+
+<details>
+<summary>Details & Preview</summary>
+
+- **Scope:** Decision matrix assumptions, segment prioritization, sensitivity checks.
+- **Preview:** *(Add screenshot path here)*
+
+</details>
+
+### 🛒 Olist SQL Analytics
+- **Summary:** Cohort retention, funnel & delivery risk KPIs.
+- **Highlights:** Multi-table SQL aggregations, repeat-purchase cohorts, SLA delay tracking.
+- **Stack:** `PostgreSQL` `SQL`
+- [Repository](https://github.com/hyuntaepark-gh/Olist-SQL-Analytics)
+
+<details>
+<summary>Details & Preview</summary>
+
+- **Scope:** Schema joins, KPI definitions, operational bottlenecks.
+- **Preview:** *(Add screenshot path here)*
+
+</details>
+
+### ☁️ AWS SQL Database Analytics
+- **Summary:** Relational schema design and query analytics.
+- **Highlights:** Normalized tables, indexing/query review, reporting views.
+- **Stack:** `AWS` `SQL`
+- [Repository](https://github.com/hyuntaepark-gh/AWS-SQL-Database-Analytics)
+
+<details>
+<summary>Details & Preview</summary>
+
+- **Scope:** Cloud DB setup notes, query plans, analytical extracts.
+- **Preview:** *(Add screenshot path here)*
+
+</details>
+
+### 📈 Tableau Visualization Projects
+- **Summary:** Interactive dashboards and executive storytelling.
+- **Highlights:** KPI drill-downs, filters/parameters, stakeholder-ready layouts.
+- **Stack:** `Tableau` `BI`
+- [Repository](https://github.com/hyuntaepark-gh/Tableau-Visualization-Projects)
+
+<details>
+<summary>Details & Preview</summary>
+
+- **Scope:** Dashboard views, metric glossary, exportable visual notes.
+- **Preview:** *(Add screenshot path here)*
+
+</details>
+
+### 🏢 SAP S/4HANA Labs
+- **Summary:** Enterprise workflows and business operations.
+- **Highlights:** End-to-end ERP process mapping and operational labs.
+- **Stack:** `SAP` `ERP`
+- [Repository](https://github.com/hyuntaepark-gh/SAP-S4HANA-Labs)
+
+<details>
+<summary>Details & Preview</summary>
+
+- **Scope:** Module flows, master/transactional data notes, lab takeaways.
+- **Preview:** *(Add screenshot path here)*
+
+</details>
 
 </details>
 
@@ -289,10 +413,46 @@
 
 <br>
 
-| Project | Stack | Focus |
-| :--- | :--- | :--- |
-| ✈️ [JFK Flight Delay Analysis](https://github.com/hyuntaepark-gh/JFK-Airport-Flight-Delay-Analysis) | `Python` `EDA` | Web scraping and flight delay patterns |
-| ₿ [Bitcoin Price Regression](https://github.com/hyuntaepark-gh/Bitcoin-Price-Regression-Analysis) | `Regression` | Financial indicators and trend modeling |
-| ⚾ [Moneyball Analysis](https://github.com/hyuntaepark-gh/Moneyball-Analysis) | `Sabermetrics` | Player valuation and statistical baselines |
+### ✈️ JFK Flight Delay Analysis
+- **Summary:** Web scraping and flight delay patterns.
+- **Highlights:** Delay distributions, carrier/route comparisons.
+- **Stack:** `Python` `EDA`
+- [Repository](https://github.com/hyuntaepark-gh/JFK-Airport-Flight-Delay-Analysis)
+
+<details>
+<summary>Details & Preview</summary>
+
+- **Scope:** Collection notes, outlier checks, summary charts.
+- **Preview:** *(Add screenshot path here)*
+
+</details>
+
+### ₿ Bitcoin Price Regression
+- **Summary:** Financial indicators and trend modeling.
+- **Highlights:** Lagged indicators, baseline regression diagnostics.
+- **Stack:** `Regression`
+- [Repository](https://github.com/hyuntaepark-gh/Bitcoin-Price-Regression-Analysis)
+
+<details>
+<summary>Details & Preview</summary>
+
+- **Scope:** Feature set, residual checks, baseline limitations.
+- **Preview:** *(Add screenshot path here)*
+
+</details>
+
+### ⚾ Moneyball Analysis
+- **Summary:** Player valuation and statistical baselines.
+- **Highlights:** Efficiency metrics vs. payroll trade-offs.
+- **Stack:** `Sabermetrics`
+- [Repository](https://github.com/hyuntaepark-gh/Moneyball-Analysis)
+
+<details>
+<summary>Details & Preview</summary>
+
+- **Scope:** Historical comparisons, metric definitions, baseline takeaways.
+- **Preview:** *(Add screenshot path here)*
+
+</details>
 
 </details>
