@@ -99,6 +99,36 @@ End-to-end retail warehouse connecting raw operational data, ETL workflows, dime
 
 📁 **[Repository](https://github.com/hyuntaepark-gh/End-To-End-Retail-Data-Warehouse)**
 
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <h3>02 &nbsp; End-to-End Retail Data Warehouse</h3>
+      <p>
+        <img src="https://img.shields.io/badge/DATA%20ENGINEERING-1D4ED8?style=flat-square" alt="Data Engineering">
+        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
+      </p>
+      <p>PostgreSQL warehouse that standardizes raw retail data into reporting-ready fact tables, dimensions, and KPI marts.</p>
+      <ul>
+        <li>Built staging → warehouse → mart architecture</li>
+        <li>Designed star-schema fact and dimension models</li>
+        <li>Standardized revenue, order, customer, and AOV metrics</li>
+      </ul>
+      <p>
+        <code>PostgreSQL</code> <code>SQL</code> <code>ETL / ELT</code> <code>Star Schema</code>
+      </p>
+      <a href="https://github.com/hyuntaepark-gh/End-To-End-Retail-Data-Warehouse">
+        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+    </td>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/End-To-End-Retail-Data-Warehouse">
+        <img src="./img/retail-data-warehouse.jpg" width="100%" alt="End-to-End Retail Data Pipeline & Lineage">
+      </a>
+    </td>
+  </tr>
+</table>
+
 ---
 
 ### 🧠 AI Executive KPI Intelligence Micro-SaaS
