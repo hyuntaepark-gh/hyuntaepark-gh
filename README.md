@@ -1,33 +1,32 @@
 <h1>Hi, I'm Hyuntae Park 👋</h1>
 
 <p>
-  <a href="https://hyuntaepark-gh.github.io/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio">
-  </a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/hyuntae-park-in">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>&nbsp;&nbsp;
-  <a href="mailto:hyuntae.park.j@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-EA4335?style=flat&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
+  <a href="https://hyuntaepark-gh.github.io/" style="text-decoration:none;"><img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/hyuntae-park-in" style="text-decoration:none;"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:hyuntae.park.j@gmail.com" style="text-decoration:none;"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
-<p>
-  <img src="./img/rutgers-logo.png" height="36" alt="Rutgers University" align="middle">&nbsp;
-  <strong>Rutgers University</strong> — M.S. Information Technology &amp; Analytics<br>
-  <img src="./img/baruch-logo.png" height="36" alt="Baruch College" align="middle">&nbsp;
-  <strong>Baruch College</strong> — B.B.A. in Marketing Analytics
-</p>
+<table>
+  <tr>
+    <td valign="middle" width="44"><img src="./img/rutgers-logo.png" height="32" alt="Rutgers University"></td>
+    <td valign="middle"><strong>Rutgers University</strong> — M.S. Information Technology &amp; Analytics</td>
+  </tr>
+  <tr>
+    <td valign="middle" width="44"><img src="./img/baruch-logo.png" height="32" alt="Baruch College"></td>
+    <td valign="middle"><strong>Baruch College</strong> — B.B.A. in Marketing Analytics</td>
+  </tr>
+</table>
 
 <p>
-  📊 <strong>Data Analytics</strong> | 🏗️ <strong>Data Engineering</strong> | 🗄️ <strong>SQL &amp; Databases</strong> | 🤖 <strong>Decision Intelligence &amp; AI</strong>
+  <code>📊 Data Analytics</code> &nbsp;
+  <code>🏗️ Data Engineering</code> &nbsp;
+  <code>🗄️ SQL &amp; Databases</code> &nbsp;
+  <code>🤖 Decision Intelligence &amp; AI</code>
 </p>
 
 <p>
   I build end-to-end data systems that turn operational data into reliable decisions — from ETL/dimensional warehouses and SQL analytics to predictive modeling, real-time apps, and evidence-grounded AI.
 </p>
-
-<hr>
 
 ## 🔧 Skills &amp; Tools
 
