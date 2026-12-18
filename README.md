@@ -251,7 +251,7 @@
 ---
 
 <details>
-<summary><strong>🧪 Applied Machine Learning & Research</strong> — <em>Deep learning, adversarial robustness, forecasting, and domain modeling experiments</em></summary>
+<summary><strong>🧪 Applied Machine Learning &amp; Research</strong> — <em>Deep learning, adversarial robustness, forecasting, and domain modeling experiments</em></summary>
 
 <br>
 
@@ -259,7 +259,7 @@
 
 <table>
   <tr>
-    <td width="58%" valign="top">
+    <td width="55%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/TIME--SERIES-1D4ED8?style=flat-square" alt="Time-Series">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -268,7 +268,7 @@
       <p>Operational analytics, uncertainty &amp; decision support for shipment demand.</p>
       <ul>
         <li>Multi-horizon shipment demand forecasting</li>
-        <li>Uncertainty intervals and inventory risk signals</li>
+        <li>Uncertainty intervals &amp; risk signals</li>
         <li>Decision-support evaluation metrics</li>
       </ul>
       <p><code>Time-Series</code> <code>Python</code> <code>Forecasting</code></p>
@@ -276,10 +276,8 @@
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="42%" valign="middle" align="center">
-      <a href="https://github.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting">
-        <img src="./img/warehouse-forecasting.jpg" width="100%" alt="Warehouse Shipment Forecasting Preview">
-      </a>
+    <td width="45%" valign="middle" align="center">
+      <em>Preview coming soon</em>
     </td>
   </tr>
 </table>
@@ -288,7 +286,7 @@
 
 <table>
   <tr>
-    <td width="58%" valign="top">
+    <td width="55%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/ML%20SECURITY-1D4ED8?style=flat-square" alt="ML Security">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -296,8 +294,8 @@
       </p>
       <p>Algorithmic malware detection and classification workflow.</p>
       <ul>
-        <li>Feature extraction and supervised baselines</li>
-        <li>Model comparison and false-positive trade-off review</li>
+        <li>Feature extraction &amp; ML baselines</li>
+        <li>Model comparison &amp; FP trade-off review</li>
         <li>Reproducible evaluation workflow</li>
       </ul>
       <p><code>Python</code> <code>ML</code> <code>Classification</code></p>
@@ -305,10 +303,8 @@
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="42%" valign="middle" align="center">
-      <a href="https://github.com/hyuntaepark-gh/Malware-Guard-AI">
-        <img src="./img/malware-guard-ai.jpg" width="100%" alt="Malware Guard AI Preview">
-      </a>
+    <td width="45%" valign="middle" align="center">
+      <em>Preview coming soon</em>
     </td>
   </tr>
 </table>
@@ -317,7 +313,7 @@
 
 <table>
   <tr>
-    <td width="58%" valign="top">
+    <td width="55%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/SPORTS%20ANALYTICS-1D4ED8?style=flat-square" alt="Sports Analytics">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -325,28 +321,26 @@
       </p>
       <p>Pitch-level analytics, statistical modeling, and predictive ML.</p>
       <ul>
-        <li>Pitch movement and velocity profiling</li>
-        <li>Outcome modeling and comparative reports</li>
-        <li>Statcast feature engineering pipelines</li>
+        <li>Pitch movement &amp; velocity profiling</li>
+        <li>Outcome modeling &amp; reports</li>
+        <li>Statcast feature pipelines</li>
       </ul>
       <p><code>Stats</code> <code>ML</code> <code>Python</code></p>
       <a href="https://github.com/hyuntaepark-gh/MLB-Statcast-Comprehensive-Analytics">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="42%" valign="middle" align="center">
-      <a href="https://github.com/hyuntaepark-gh/MLB-Statcast-Comprehensive-Analytics">
-        <img src="./img/mlb-statcast.jpg" width="100%" alt="MLB Statcast Analytics Preview">
-      </a>
+    <td width="45%" valign="middle" align="center">
+      <em>Preview coming soon</em>
     </td>
   </tr>
 </table>
 
-### ⚽ EPL Team Style & Prediction
+### ⚽ EPL Team Style &amp; Prediction
 
 <table>
   <tr>
-    <td width="58%" valign="top">
+    <td width="55%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/UNSUPERVISED%20ML-1D4ED8?style=flat-square" alt="Unsupervised ML">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -355,18 +349,16 @@
       <p>Unsupervised team-style profiling and match prediction.</p>
       <ul>
         <li>Dimensionality reduction with PCA</li>
-        <li>Tactical archetype clustering via K-Means</li>
-        <li>Match outcome modeling and validation</li>
+        <li>Tactical clustering via K-Means</li>
+        <li>Match outcome validation</li>
       </ul>
       <p><code>PCA</code> <code>K-Means</code> <code>Python</code></p>
       <a href="https://github.com/hyuntaepark-gh/EPL-Team-Style-Analysis-Match-Prediction-System">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="42%" valign="middle" align="center">
-      <a href="https://github.com/hyuntaepark-gh/EPL-Team-Style-Analysis-Match-Prediction-System">
-        <img src="./img/epl-team-style.jpg" width="100%" alt="EPL Team Style & Prediction Preview">
-      </a>
+    <td width="45%" valign="middle" align="center">
+      <em>Preview coming soon</em>
     </td>
   </tr>
 </table>
@@ -375,7 +367,7 @@
 
 <table>
   <tr>
-    <td width="58%" valign="top">
+    <td width="55%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/RESEARCH%20LAB-1D4ED8?style=flat-square" alt="Research Lab">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -383,19 +375,17 @@
       </p>
       <p>Applied AI experiments, paper reviews, and prototypes.</p>
       <ul>
-        <li>Literature notes and hypothesis testing</li>
-        <li>PyTorch and NLP model prototyping</li>
-        <li>Reproducible experiment structure</li>
+        <li>Literature notes &amp; hypothesis tests</li>
+        <li>PyTorch &amp; NLP prototyping</li>
+        <li>Reproducible experiment layout</li>
       </ul>
       <p><code>PyTorch</code> <code>NLP</code> <code>Research</code></p>
       <a href="https://github.com/hyuntaepark-gh/Applied-AI-Research-Lab">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="42%" valign="middle" align="center">
-      <a href="https://github.com/hyuntaepark-gh/Applied-AI-Research-Lab">
-        <img src="./img/applied-ai-lab.jpg" width="100%" alt="Applied AI Research Lab Preview">
-      </a>
+    <td width="45%" valign="middle" align="center">
+      <em>Preview coming soon</em>
     </td>
   </tr>
 </table>
@@ -405,7 +395,7 @@
 ---
 
 <details>
-<summary><strong>📊 Business Analytics & Data Intelligence</strong> — <em>Decision-oriented SQL, KPI modeling, BI dashboards, and ERP workflows</em></summary>
+<summary><strong>📊 Business Analytics &amp; Data Intelligence</strong> — <em>Decision-oriented SQL, KPI modeling, BI dashboards, and ERP workflows</em></summary>
 
 <br>
 
@@ -413,7 +403,7 @@
 
 <table>
   <tr>
-    <td width="58%" valign="top">
+    <td width="55%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/DECISION%20ML-1D4ED8?style=flat-square" alt="Decision ML">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -421,19 +411,17 @@
       </p>
       <p>Revenue-optimized retention decision modeling.</p>
       <ul>
-        <li>Cost-sensitive churn probability scoring</li>
-        <li>Expected value and ROI threshold tuning</li>
-        <li>Actionable customer segment targeting</li>
+        <li>Cost-sensitive churn scoring</li>
+        <li>EV &amp; ROI threshold tuning</li>
+        <li>Actionable segment targeting</li>
       </ul>
       <p><code>Cost-ML</code> <code>Python</code></p>
       <a href="https://github.com/hyuntaepark-gh/Customer-Churn-Decision-Analytics">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="42%" valign="middle" align="center">
-      <a href="https://github.com/hyuntaepark-gh/Customer-Churn-Decision-Analytics">
-        <img src="./img/churn-decision.jpg" width="100%" alt="Churn Decision Analytics Preview">
-      </a>
+    <td width="45%" valign="middle" align="center">
+      <em>Preview coming soon</em>
     </td>
   </tr>
 </table>
@@ -442,7 +430,7 @@
 
 <table>
   <tr>
-    <td width="58%" valign="top">
+    <td width="55%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/SQL%20ANALYTICS-1D4ED8?style=flat-square" alt="SQL Analytics">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -450,19 +438,17 @@
       </p>
       <p>Cohort retention, funnel &amp; delivery risk KPIs.</p>
       <ul>
-        <li>Multi-table PostgreSQL analytical queries</li>
-        <li>Repeat purchase cohorts and conversion funnels</li>
-        <li>Fulfillment delay and SLA risk tracking</li>
+        <li>Multi-table PostgreSQL queries</li>
+        <li>Cohort &amp; conversion funnels</li>
+        <li>Fulfillment delay &amp; SLA tracking</li>
       </ul>
       <p><code>PostgreSQL</code> <code>SQL</code></p>
       <a href="https://github.com/hyuntaepark-gh/Olist-SQL-Analytics">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="42%" valign="middle" align="center">
-      <a href="https://github.com/hyuntaepark-gh/Olist-SQL-Analytics">
-        <img src="./img/olist-sql.jpg" width="100%" alt="Olist SQL Analytics Preview">
-      </a>
+    <td width="45%" valign="middle" align="center">
+      <em>Preview coming soon</em>
     </td>
   </tr>
 </table>
@@ -471,7 +457,7 @@
 
 <table>
   <tr>
-    <td width="58%" valign="top">
+    <td width="55%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/CLOUD%20SQL-1D4ED8?style=flat-square" alt="Cloud SQL">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -479,8 +465,8 @@
       </p>
       <p>Relational schema design and query analytics.</p>
       <ul>
-        <li>Cloud-hosted relational data modeling</li>
-        <li>Indexing and analytical query optimization</li>
+        <li>Cloud relational data modeling</li>
+        <li>Indexing &amp; query optimization</li>
         <li>Reporting-ready KPI aggregations</li>
       </ul>
       <p><code>AWS</code> <code>SQL</code></p>
@@ -488,10 +474,8 @@
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="42%" valign="middle" align="center">
-      <a href="https://github.com/hyuntaepark-gh/AWS-SQL-Database-Analytics">
-        <img src="./img/aws-sql.jpg" width="100%" alt="AWS SQL Database Analytics Preview">
-      </a>
+    <td width="45%" valign="middle" align="center">
+      <em>Preview coming soon</em>
     </td>
   </tr>
 </table>
@@ -500,7 +484,7 @@
 
 <table>
   <tr>
-    <td width="58%" valign="top">
+    <td width="55%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/BI%20DASHBOARDS-1D4ED8?style=flat-square" alt="BI Dashboards">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -508,19 +492,17 @@
       </p>
       <p>Interactive dashboards and executive storytelling.</p>
       <ul>
-        <li>KPI drill-downs and parameter controls</li>
-        <li>Visual hierarchy for stakeholder reviews</li>
-        <li>Cross-domain BI reporting templates</li>
+        <li>KPI drill-downs &amp; parameters</li>
+        <li>Stakeholder-ready visual hierarchy</li>
+        <li>Cross-domain BI templates</li>
       </ul>
       <p><code>Tableau</code> <code>BI</code></p>
       <a href="https://github.com/hyuntaepark-gh/Tableau-Visualization-Projects">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="42%" valign="middle" align="center">
-      <a href="https://github.com/hyuntaepark-gh/Tableau-Visualization-Projects">
-        <img src="./img/tableau-projects.jpg" width="100%" alt="Tableau Visualization Projects Preview">
-      </a>
+    <td width="45%" valign="middle" align="center">
+      <em>Preview coming soon</em>
     </td>
   </tr>
 </table>
@@ -529,7 +511,7 @@
 
 <table>
   <tr>
-    <td width="58%" valign="top">
+    <td width="55%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/ERP%20LABS-1D4ED8?style=flat-square" alt="ERP Labs">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -537,8 +519,8 @@
       </p>
       <p>Enterprise workflows and business operations.</p>
       <ul>
-        <li>End-to-end ERP process walkthroughs</li>
-        <li>Master and transactional data flow mapping</li>
+        <li>End-to-end ERP process labs</li>
+        <li>Master &amp; transaction flow mapping</li>
         <li>Operational reporting alignment</li>
       </ul>
       <p><code>SAP</code> <code>ERP</code></p>
@@ -546,10 +528,8 @@
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="42%" valign="middle" align="center">
-      <a href="https://github.com/hyuntaepark-gh/SAP-S4HANA-Labs">
-        <img src="./img/sap-s4hana-labs.jpg" width="100%" alt="SAP S/4HANA Labs Preview">
-      </a>
+    <td width="45%" valign="middle" align="center">
+      <em>Preview coming soon</em>
     </td>
   </tr>
 </table>
@@ -567,7 +547,7 @@
 
 <table>
   <tr>
-    <td width="58%" valign="top">
+    <td width="55%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/EDA%20%26%20SCRAPING-1D4ED8?style=flat-square" alt="EDA & Scraping">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -575,18 +555,16 @@
       </p>
       <p>Web scraping and flight delay patterns.</p>
       <ul>
-        <li>Delay distribution and carrier comparisons</li>
-        <li>Seasonal and route-level exploratory checks</li>
+        <li>Delay distributions &amp; comparisons</li>
+        <li>Seasonal &amp; route checks</li>
       </ul>
       <p><code>Python</code> <code>EDA</code></p>
       <a href="https://github.com/hyuntaepark-gh/JFK-Airport-Flight-Delay-Analysis">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="42%" valign="middle" align="center">
-      <a href="https://github.com/hyuntaepark-gh/JFK-Airport-Flight-Delay-Analysis">
-        <img src="./img/jfk-flight-delay.jpg" width="100%" alt="JFK Flight Delay Analysis Preview">
-      </a>
+    <td width="45%" valign="middle" align="center">
+      <em>Preview coming soon</em>
     </td>
   </tr>
 </table>
@@ -595,7 +573,7 @@
 
 <table>
   <tr>
-    <td width="58%" valign="top">
+    <td width="55%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/REGRESSION-1D4ED8?style=flat-square" alt="Regression">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -603,18 +581,16 @@
       </p>
       <p>Financial indicators and trend modeling.</p>
       <ul>
-        <li>Lagged indicators and baseline regression</li>
-        <li>Residual diagnostics and limitation review</li>
+        <li>Lagged indicators &amp; regression</li>
+        <li>Residual &amp; limitation review</li>
       </ul>
       <p><code>Regression</code> <code>Python</code></p>
       <a href="https://github.com/hyuntaepark-gh/Bitcoin-Price-Regression-Analysis">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="42%" valign="middle" align="center">
-      <a href="https://github.com/hyuntaepark-gh/Bitcoin-Price-Regression-Analysis">
-        <img src="./img/bitcoin-regression.jpg" width="100%" alt="Bitcoin Price Regression Preview">
-      </a>
+    <td width="45%" valign="middle" align="center">
+      <em>Preview coming soon</em>
     </td>
   </tr>
 </table>
@@ -623,7 +599,7 @@
 
 <table>
   <tr>
-    <td width="58%" valign="top">
+    <td width="55%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/SABERMETRICS-1D4ED8?style=flat-square" alt="Sabermetrics">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -631,7 +607,7 @@
       </p>
       <p>Player valuation and statistical baselines.</p>
       <ul>
-        <li>Efficiency metrics vs. payroll trade-offs</li>
+        <li>Efficiency vs. payroll trade-offs</li>
         <li>Historical baseline comparisons</li>
       </ul>
       <p><code>Sabermetrics</code> <code>Analytics</code></p>
@@ -639,10 +615,8 @@
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="42%" valign="middle" align="center">
-      <a href="https://github.com/hyuntaepark-gh/Moneyball-Analysis">
-        <img src="./img/moneyball-analysis.jpg" width="100%" alt="Moneyball Analysis Preview">
-      </a>
+    <td width="45%" valign="middle" align="center">
+      <em>Preview coming soon</em>
     </td>
   </tr>
 </table>
