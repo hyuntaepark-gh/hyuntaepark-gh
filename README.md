@@ -136,47 +136,52 @@ Full-stack MLB analytics platform combining live game tracking, player/team inte
 ---
 
 ### 🔬 Advanced LLM Scientific Research System
+
 Literature research system combining hybrid retrieval, RAG, and evidence-grounded comparison workflows.
 
-- Lexical, semantic, and hybrid document retrieval
-- BM25, TF-IDF, and ranking experiments
-- Paper comparison and citation analysis
-- Evidence verification and reproducible evaluation
-
-**Focus:** Python · RAG · Information Retrieval · LLM · Research Evaluation
+- Hybrid retrieval (BM25, TF-IDF, semantic ranking) & paper/citation comparison
+- Evidence verification and reproducible evaluation pipelines
+- **Tech:** Python · RAG · Information Retrieval · LLM · Research Evaluation
 
 📁 **[Repository](https://github.com/hyuntaepark-gh/Advanced-LLM-Scientific-Research-System)**
 
 ---
 
-## 🧪 Applied Machine Learning &amp; Research
+## 🧪 Applied Machine Learning & Research
+> *Deep learning, adversarial robustness, forecasting, and domain modeling experiments.*
 
-| Project | Focus |
-|---|---|
-| 🧬 [IDC Adversarial Robustness](https://github.com/hyuntaepark-gh/IDC-Adversarial-Robustness) | Deep learning, adversarial attacks, model robustness, XAI |
-| 🛡️ [Malware Guard AI](https://github.com/hyuntaepark-gh/Malware-Guard-AI) | Algorithmic malware detection and classification |
-| ⚾ [MLB Statcast Comprehensive Analytics](https://github.com/hyuntaepark-gh/MLB-Statcast-Comprehensive-Analytics) | Pitch-level analytics, statistical modeling, predictive ML |
-| 🏭 [AI Warehouse Shipment Forecasting](https://github.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting) | Time-series forecasting, operational analytics, decision support |
-| ⚽ [EPL Team Style &amp; Match Prediction](https://github.com/hyuntaepark-gh/EPL-Team-Style-Analysis-Match-Prediction-System) | Unsupervised learning, clustering, PCA, match prediction |
-
----
-
-## 📊 Business Analytics &amp; Data Intelligence
-
-| Project | Focus |
-|---|---|
-| 📉 [Customer Churn Decision Analytics](https://github.com/hyuntaepark-gh/Customer-Churn-Decision-Analytics) | Cost-sensitive learning, revenue-optimized retention decisions |
-| 🛒 [Olist SQL Analytics](https://github.com/hyuntaepark-gh/olist-sql-analytics) | Advanced SQL, cohort retention, funnel &amp; delivery risk KPIs |
-| 📈 [Tableau Visualization Projects](https://github.com/hyuntaepark-gh/Tableau-Visualization-Projects) | BI dashboards, executive storytelling |
-| 🏢 [SAP S/4HANA Labs](https://github.com/hyuntaepark-gh/SAP-S4HANA-Labs) | Enterprise ERP workflows and business operations |
-| ☁️ [AWS SQL Database Analytics](https://github.com/hyuntaepark-gh/AWS-SQL-Database-Analytics) | Relational schema design, SQL analytics |
+| Project | Stack | Focus |
+|---|---|---|
+| 🧬 [IDC Adversarial Robustness](https://github.com/hyuntaepark-gh/IDC-Adversarial-Robustness) | `PyTorch` `XAI` | Deep learning, adversarial attacks, model robustness |
+| 🛡️ [Malware Guard AI](https://github.com/hyuntaepark-gh/Malware-Guard-AI) | `ML` `Python` | Algorithmic malware detection and classification |
+| ⚾ [MLB Statcast Comprehensive Analytics](https://github.com/hyuntaepark-gh/MLB-Statcast-Comprehensive-Analytics) | `Stats` `ML` | Pitch-level analytics, statistical modeling, predictive ML |
+| 🏭 [AI Warehouse Shipment Forecasting](https://github.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting) | `Time-Series` | Operational analytics, uncertainty & decision support |
+| ⚽ [EPL Team Style & Match Prediction](https://github.com/hyuntaepark-gh/EPL-Team-Style-Analysis-Match-Prediction-System) | `PCA` `Clustering` | Unsupervised team-style profiling and match prediction |
 
 ---
 
-## 📚 Additional Analytics Projects
+## 📊 Business Analytics & Data Intelligence
+> *Decision-oriented SQL, KPI modeling, BI dashboards, and ERP workflows.*
 
-| Project | Focus |
-|---|---|
-| ✈️ [JFK Airport Flight Delay Analysis](https://github.com/hyuntaepark-gh/JFK-Airport-Flight-Delay-Analysis) | Web scraping, EDA, delay patterns |
-| ₿ [Bitcoin Price Regression Analysis](https://github.com/hyuntaepark-gh/Bitcoin-Price-Regression-Analysis) | Regression modeling, financial indicators |
-| ⚾ [Moneyball Analysis](https://github.com/hyuntaepark-gh/Moneyball-Analysis) | Sabermetrics, player valuation |
+| Project | Stack | Focus |
+|---|---|---|
+| 📉 [Customer Churn Decision Analytics](https://github.com/hyuntaepark-gh/Customer-Churn-Decision-Analytics) | `Cost-Sensitive ML` | Revenue-optimized retention decision modeling |
+| 🛒 [Olist SQL Analytics](https://github.com/hyuntaepark-gh/Olist-SQL-Analytics) | `PostgreSQL` `SQL` | Cohort retention, funnel & delivery risk KPIs |
+| 📈 [Tableau Visualization Projects](https://github.com/hyuntaepark-gh/Tableau-Visualization-Projects) | `Tableau` `BI` | Interactive dashboards and executive storytelling |
+| 🏢 [SAP S/4HANA Labs](https://github.com/hyuntaepark-gh/SAP-S4HANA-Labs) | `ERP` `SAP` | Enterprise workflows and business operations |
+| ☁️ [AWS SQL Database Analytics](https://github.com/hyuntaepark-gh/AWS-SQL-Database-Analytics) | `AWS` `SQL` | Relational schema design and query analytics |
+
+---
+
+<details>
+<summary><strong>📚 Additional Analytics Projects (3)</strong> — <em>Earlier exploratory studies and statistical baselines</em></summary>
+
+<br>
+
+| Project | Stack | Focus |
+|---|---|---|
+| ✈️ [JFK Airport Flight Delay Analysis](https://github.com/hyuntaepark-gh/JFK-Airport-Flight-Delay-Analysis) | `Python` `EDA` | Web scraping and flight delay patterns |
+| ₿ [Bitcoin Price Regression Analysis](https://github.com/hyuntaepark-gh/Bitcoin-Price-Regression-Analysis) | `Regression` | Financial indicators and trend modeling |
+| ⚾ [Moneyball Analysis](https://github.com/hyuntaepark-gh/Moneyball-Analysis) | `Sabermetrics` | Player valuation and statistical baselines |
+
+</details>
