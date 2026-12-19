@@ -112,7 +112,6 @@
   <img src="https://cdn.simpleicons.org/sap/0FAAFF" height="26" alt="SAP" align="middle"> <strong>SAP S/4HANA</strong>&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/quickbooks/2CA01C" height="26" alt="QuickBooks" align="middle"> <strong>QuickBooks</strong>&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="26" alt="Git" align="middle"> <strong>Git</strong>&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/8B949E" height="26" alt="GitHub" align="middle"> <strong>GitHub</strong>&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="26" alt="VS Code" align="middle"> <strong>VS Code</strong>&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" height="26" alt="Jupyter" align="middle"> <strong>Jupyter</strong>
 </p>
