@@ -317,7 +317,7 @@
 
 <table>
   <tr>
-    <td width="55%" valign="top">
+    <td width="58%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/SPORTS%20ANALYTICS-1D4ED8?style=flat-square" alt="Sports Analytics">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -334,12 +334,13 @@
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="45%" valign="middle" align="center">
-      <em>Preview coming soon</em>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/MLB-Statcast-Comprehensive-Analytics">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/MLB-Statcast-Comprehensive-Analytics/main/images/01_pitch_mix_history.png" width="100%" alt="Pitch-type composition across years">
+      </a>
     </td>
   </tr>
 </table>
-
 ### ⚽ EPL Team Style &amp; Prediction
 
 <table>
