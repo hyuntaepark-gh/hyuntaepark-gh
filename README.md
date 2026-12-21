@@ -561,7 +561,7 @@
 ### ✈️ JFK Flight Delay Analysis
 <table>
   <tr>
-    <td width="55%" valign="top">
+    <td width="58%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/EDA%20%26%20SCRAPING-1D4ED8?style=flat-square" alt="EDA & Scraping">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -577,8 +577,10 @@
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="45%" valign="middle" align="center">
-      <em>Preview coming soon</em>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/JFK-Airport-Flight-Delay-Analysis">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/JFK-Airport-Flight-Delay-Analysis/main/images/33_executive_summary_final.png" width="100%" alt="JFK Flight Delay Executive Summary">
+      </a>
     </td>
   </tr>
 </table>
@@ -586,7 +588,7 @@
 ### ₿ Bitcoin Price Regression
 <table>
   <tr>
-    <td width="55%" valign="top">
+    <td width="58%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/REGRESSION-1D4ED8?style=flat-square" alt="Regression">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -602,8 +604,10 @@
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="45%" valign="middle" align="center">
-      <em>Preview coming soon</em>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/Bitcoin-Price-Regression-Analysis">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/Bitcoin-Price-Regression-Analysis/main/images/35_final_HARX_crisis_window.png" width="100%" alt="Bitcoin HARX Crisis Window">
+      </a>
     </td>
   </tr>
 </table>
@@ -611,7 +615,7 @@
 ### ⚾ Moneyball Analysis
 <table>
   <tr>
-    <td width="55%" valign="top">
+    <td width="58%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/SABERMETRICS-1D4ED8?style=flat-square" alt="Sabermetrics">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -627,8 +631,10 @@
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="45%" valign="middle" align="center">
-      <em>Preview coming soon</em>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/Moneyball-Analysis">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/Moneyball-Analysis/main/visuals/obp_vs_runs.png" width="100%" alt="Moneyball OBP vs Runs">
+      </a>
     </td>
   </tr>
 </table>
