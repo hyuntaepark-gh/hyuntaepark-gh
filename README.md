@@ -212,7 +212,7 @@
     </td>
     <td width="42%" valign="middle" align="center">
       <a href="https://github.com/hyuntaepark-gh/AI-Executive-KPI-Intelligence-Micro-SaaS">
-        <img src="./img/kpi-intelligence.jpg" width="100%" alt="AI Executive KPI Intelligence Preview">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/AI-Executive-KPI-Intelligence-Micro-SaaS/master/docs/End-to-End%20System%20Architecture%20of%20the%20KPI%20Intelligence%20System.png" width="100%" alt="End-to-End System Architecture of the KPI Intelligence System">
       </a>
     </td>
   </tr>
