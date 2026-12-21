@@ -317,7 +317,6 @@
 </table>
 
 ### ⚾ MLB Statcast Analytics
-
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -405,6 +404,8 @@
   </tr>
 </table>
 
+</details>
+
 ---
 
 <details>
@@ -413,7 +414,6 @@
 <br>
 
 ### 📉 Churn Decision Analytics
-
 <table>
   <tr>
     <td width="55%" valign="top">
@@ -440,7 +440,6 @@
 </table>
 
 ### 🛒 Olist SQL Analytics
-
 <table>
   <tr>
     <td width="55%" valign="top">
@@ -467,7 +466,6 @@
 </table>
 
 ### ☁️ AWS SQL Database Analytics
-
 <table>
   <tr>
     <td width="55%" valign="top">
@@ -494,7 +492,6 @@
 </table>
 
 ### 📈 Tableau Visualization Projects
-
 <table>
   <tr>
     <td width="55%" valign="top">
@@ -521,7 +518,6 @@
 </table>
 
 ### 🏢 SAP S/4HANA Labs
-
 <table>
   <tr>
     <td width="55%" valign="top">
@@ -557,7 +553,6 @@
 <br>
 
 ### ✈️ JFK Flight Delay Analysis
-
 <table>
   <tr>
     <td width="55%" valign="top">
@@ -583,7 +578,6 @@
 </table>
 
 ### ₿ Bitcoin Price Regression
-
 <table>
   <tr>
     <td width="55%" valign="top">
@@ -609,7 +603,6 @@
 </table>
 
 ### ⚾ Moneyball Analysis
-
 <table>
   <tr>
     <td width="55%" valign="top">
