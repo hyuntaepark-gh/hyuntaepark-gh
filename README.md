@@ -344,29 +344,33 @@
     </td>
   </tr>
 </table>
-### ⚽ EPL Team Style &amp; Prediction
 
+### ⚽ EPL Team Style Analysis & Match Prediction
 <table>
   <tr>
-    <td width="55%" valign="top">
+    <td width="58%" valign="top">
       <p>
-        <img src="https://img.shields.io/badge/UNSUPERVISED%20ML-1D4ED8?style=flat-square" alt="Unsupervised ML">
+        <img src="https://img.shields.io/badge/SPORTS%20ANALYTICS-1D4ED8?style=flat-square" alt="Sports Analytics">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
         <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
       </p>
-      <p>Unsupervised team-style profiling and match prediction.</p>
+      <p>Team tactical style profiling with PCA and match outcome prediction modeling for EPL.</p>
       <ul>
-        <li>Dimensionality reduction with PCA</li>
-        <li>Tactical clustering via K-Means</li>
-        <li>Match outcome validation</li>
+        <li>PCA-based team style clustering and visualization</li>
+        <li>Match feature engineering and predictive modeling</li>
+        <li>Tactical comparison across squads</li>
       </ul>
-      <p><code>PCA</code> <code>K-Means</code> <code>Python</code></p>
+      <p>
+        <code>Python</code> <code>PCA</code> <code>ML</code> <code>Sports Analytics</code>
+      </p>
       <a href="https://github.com/hyuntaepark-gh/EPL-Team-Style-Analysis-Match-Prediction-System">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="45%" valign="middle" align="center">
-      <em>Preview coming soon</em>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/EPL-Team-Style-Analysis-Match-Prediction-System">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/EPL-Team-Style-Analysis-Match-Prediction-System/main/screenshot/epl_pca_team_styles.png" width="100%" alt="EPL PCA Team Styles">
+      </a>
     </td>
   </tr>
 </table>
