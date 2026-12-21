@@ -122,29 +122,33 @@
 
 ---
 
-### 🏭 Warehouse Shipment Forecasting
-
+### ⚾ Baseball Live Analytics
 <table>
   <tr>
-    <td width="55%" valign="top">
+    <td width="58%" valign="top">
       <p>
-        <img src="https://img.shields.io/badge/TIME--SERIES-1D4ED8?style=flat-square" alt="Time-Series">
+        <img src="https://img.shields.io/badge/FULL--STACK%20DATA%20PRODUCT-1D4ED8?style=flat-square" alt="Full-Stack Data Product">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
         <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
       </p>
-      <p>Operational analytics, uncertainty &amp; decision support for shipment demand.</p>
+      <p>Full-stack MLB analytics platform combining live game tracking, player/team intelligence, and transaction feeds.</p>
       <ul>
-        <li>Multi-horizon shipment demand forecasting</li>
-        <li>Uncertainty intervals &amp; risk signals</li>
-        <li>Decision-support evaluation metrics</li>
+        <li>Live pitch-by-pitch game analytics</li>
+        <li>Player, roster, and performance insights</li>
+        <li>Trade and transaction tracking</li>
+        <li>API-driven data integration and interactive UI</li>
       </ul>
-      <p><code>Time-Series</code> <code>Python</code> <code>Forecasting</code></p>
-      <a href="https://github.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting">
-        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      <p>
+        <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>React</code> <code>REST APIs</code>
+      </p>
+      <a href="https://baseball-live-analytics.onrender.com/">
+        <img src="https://img.shields.io/badge/LIVE%20DEMO%20%E2%86%97-DC2626?style=for-the-badge" alt="Live Demo">
       </a>
     </td>
-    <td width="45%" valign="middle" align="center">
-      <em>Preview coming soon</em>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://baseball-live-analytics.onrender.com/">
+        <img src="./img/baseball-live-analytics.jpg" width="100%" alt="Baseball Live Analytics Preview">
+      </a>
     </td>
   </tr>
 </table>
@@ -152,7 +156,6 @@
 ---
 
 ### 🗄️ End-to-End Retail Data Warehouse
-
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -217,39 +220,6 @@
 
 ---
 
-### ⚾ Baseball Live Analytics
-<table>
-  <tr>
-    <td width="58%" valign="top">
-      <p>
-        <img src="https://img.shields.io/badge/FULL--STACK%20DATA%20PRODUCT-1D4ED8?style=flat-square" alt="Full-Stack Data Product">
-        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
-        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
-      </p>
-      <p>Full-stack MLB analytics platform combining live game tracking, player/team intelligence, and transaction feeds.</p>
-      <ul>
-        <li>Live pitch-by-pitch game analytics</li>
-        <li>Player, roster, and performance insights</li>
-        <li>Trade and transaction tracking</li>
-        <li>API-driven data integration and interactive UI</li>
-      </ul>
-      <p>
-        <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>React</code> <code>REST APIs</code>
-      </p>
-      <a href="https://baseball-live-analytics.onrender.com/">
-        <img src="https://img.shields.io/badge/LIVE%20DEMO%20%E2%86%97-DC2626?style=for-the-badge" alt="Live Demo">
-      </a>
-    </td>
-    <td width="42%" valign="middle" align="center">
-      <a href="https://baseball-live-analytics.onrender.com/">
-        <img src="./img/baseball-live-analytics.jpg" width="100%" alt="Baseball Live Analytics Preview">
-      </a>
-    </td>
-  </tr>
-</table>
-
----
-
 ### 🔬 Advanced LLM Scientific Research System
 <table>
   <tr>
@@ -275,6 +245,34 @@
       <a href="https://github.com/hyuntaepark-gh/Advanced-LLM-Scientific-Research-System">
         <img src="./img/llm-research-system.jpg" width="100%" alt="Advanced LLM Scientific Research System Preview">
       </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🏭 Warehouse Shipment Forecasting
+<table>
+  <tr>
+    <td width="55%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/TIME--SERIES-1D4ED8?style=flat-square" alt="Time-Series">
+        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
+      </p>
+      <p>Operational analytics, uncertainty &amp; decision support for shipment demand.</p>
+      <ul>
+        <li>Multi-horizon shipment demand forecasting</li>
+        <li>Uncertainty intervals &amp; risk signals</li>
+        <li>Decision-support evaluation metrics</li>
+      </ul>
+      <p><code>Time-Series</code> <code>Python</code> <code>Forecasting</code></p>
+      <a href="https://github.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting">
+        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+    </td>
+    <td width="45%" valign="middle" align="center">
+      <em>Preview coming soon</em>
     </td>
   </tr>
 </table>
