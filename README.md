@@ -122,11 +122,6 @@
 
 ---
 
-<details>
-<summary><strong>🧪 Applied Machine Learning &amp; Research</strong> — <em>Deep learning, adversarial robustness, forecasting, and domain modeling experiments</em></summary>
-
-<br>
-
 ### 🏭 Warehouse Shipment Forecasting
 
 <table>
@@ -285,6 +280,11 @@
 </table>
 
 ---
+
+<details>
+<summary><strong>🧪 Applied Machine Learning &amp; Research</strong> — <em>Deep learning, adversarial robustness, forecasting, and domain modeling experiments</em></summary>
+
+<br>
 
 ### 🛡️ Malware Guard AI
 
