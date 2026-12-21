@@ -287,28 +287,31 @@
 <br>
 
 ### 🛡️ Malware Guard AI
-
 <table>
   <tr>
-    <td width="55%" valign="top">
+    <td width="58%" valign="top">
       <p>
-        <img src="https://img.shields.io/badge/ML%20SECURITY-1D4ED8?style=flat-square" alt="ML Security">
+        <img src="https://img.shields.io/badge/SECURITY%20ML-1D4ED8?style=flat-square" alt="Security ML">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
         <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
       </p>
-      <p>Algorithmic malware detection and classification workflow.</p>
+      <p>Cost-sensitive malware detection and explainable model evaluation under low false-positive constraints.</p>
       <ul>
-        <li>Feature extraction &amp; ML baselines</li>
-        <li>Model comparison &amp; FP trade-off review</li>
-        <li>Reproducible evaluation workflow</li>
+        <li>Low-FPR operating point &amp; ROC/PR evaluation</li>
+        <li>Cost-sensitive modeling and family-level error analysis</li>
+        <li>SHAP global and case-level interpretability</li>
       </ul>
-      <p><code>Python</code> <code>ML</code> <code>Classification</code></p>
+      <p>
+        <code>Python</code> <code>LightGBM</code> <code>SHAP</code> <code>Security ML</code>
+      </p>
       <a href="https://github.com/hyuntaepark-gh/Malware-Guard-AI">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="45%" valign="middle" align="center">
-      <em>Preview coming soon</em>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/Malware-Guard-AI">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/Malware-Guard-AI/main/outputs/figures/roc_curves.png" width="100%" alt="Malware Guard AI ROC Curves">
+      </a>
     </td>
   </tr>
 </table>
