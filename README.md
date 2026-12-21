@@ -267,8 +267,8 @@
         <li>Decision-support evaluation metrics</li>
       </ul>
       <p><code>Time-Series</code> <code>Python</code> <code>Forecasting</code></p>
-      <a href="https://github.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting">
-        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      <a href="https://ai-warehouse-shipment-forecasting.onrender.com/">
+        <img src="https://img.shields.io/badge/LIVE%20DEMO%20%E2%86%97-DC2626?style=for-the-badge" alt="Live Demo">
       </a>
     </td>
     <td width="45%" valign="middle" align="center">
