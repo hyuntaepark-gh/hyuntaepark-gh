@@ -120,10 +120,13 @@
 
 ## 🚀 Featured Projects
 
+---
+
+### 🗄️ End-to-End Retail Data Warehouse
+
 <table>
   <tr>
     <td width="58%" valign="top">
-      <h3>02 &nbsp; End-to-End Retail Data Warehouse</h3>
       <p>
         <img src="https://img.shields.io/badge/DATA%20ENGINEERING-1D4ED8?style=flat-square" alt="Data Engineering">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
