@@ -254,7 +254,7 @@
 ### 🏭 Warehouse Shipment Forecasting
 <table>
   <tr>
-    <td width="55%" valign="top">
+    <td width="58%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/TIME--SERIES-1D4ED8?style=flat-square" alt="Time-Series">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -271,8 +271,10 @@
         <img src="https://img.shields.io/badge/LIVE%20DEMO%20%E2%86%97-DC2626?style=for-the-badge" alt="Live Demo">
       </a>
     </td>
-    <td width="45%" valign="middle" align="center">
-      <em>Preview coming soon</em>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://ai-warehouse-shipment-forecasting.onrender.com/">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting/main/images/01_Web_Application_Overview.png" width="100%" alt="Warehouse Shipment Forecasting Preview">
+      </a>
     </td>
   </tr>
 </table>
