@@ -122,6 +122,40 @@
 
 ---
 
+<details>
+<summary><strong>🧪 Applied Machine Learning &amp; Research</strong> — <em>Deep learning, adversarial robustness, forecasting, and domain modeling experiments</em></summary>
+
+<br>
+
+### 🏭 Warehouse Shipment Forecasting
+
+<table>
+  <tr>
+    <td width="55%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/TIME--SERIES-1D4ED8?style=flat-square" alt="Time-Series">
+        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
+      </p>
+      <p>Operational analytics, uncertainty &amp; decision support for shipment demand.</p>
+      <ul>
+        <li>Multi-horizon shipment demand forecasting</li>
+        <li>Uncertainty intervals &amp; risk signals</li>
+        <li>Decision-support evaluation metrics</li>
+      </ul>
+      <p><code>Time-Series</code> <code>Python</code> <code>Forecasting</code></p>
+      <a href="https://github.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting">
+        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+    </td>
+    <td width="45%" valign="middle" align="center">
+      <em>Preview coming soon</em>
+    </td>
+  </tr>
+</table>
+
+---
+
 ### 🗄️ End-to-End Retail Data Warehouse
 
 <table>
@@ -251,38 +285,6 @@
 </table>
 
 ---
-
-<details>
-<summary><strong>🧪 Applied Machine Learning &amp; Research</strong> — <em>Deep learning, adversarial robustness, forecasting, and domain modeling experiments</em></summary>
-
-<br>
-
-### 🏭 Warehouse Shipment Forecasting
-
-<table>
-  <tr>
-    <td width="55%" valign="top">
-      <p>
-        <img src="https://img.shields.io/badge/TIME--SERIES-1D4ED8?style=flat-square" alt="Time-Series">
-        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
-        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
-      </p>
-      <p>Operational analytics, uncertainty &amp; decision support for shipment demand.</p>
-      <ul>
-        <li>Multi-horizon shipment demand forecasting</li>
-        <li>Uncertainty intervals &amp; risk signals</li>
-        <li>Decision-support evaluation metrics</li>
-      </ul>
-      <p><code>Time-Series</code> <code>Python</code> <code>Forecasting</code></p>
-      <a href="https://github.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting">
-        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
-      </a>
-    </td>
-    <td width="45%" valign="middle" align="center">
-      <em>Preview coming soon</em>
-    </td>
-  </tr>
-</table>
 
 ### 🛡️ Malware Guard AI
 
