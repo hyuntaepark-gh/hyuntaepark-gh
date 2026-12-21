@@ -243,7 +243,7 @@
     </td>
     <td width="42%" valign="middle" align="center">
       <a href="https://github.com/hyuntaepark-gh/Advanced-LLM-Scientific-Research-System">
-        <img src="./img/llm-research-system.jpg" width="100%" alt="Advanced LLM Scientific Research System Preview">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/Advanced-LLM-Scientific-Research-System/main/images/01_Scientific_Research_System_Architecture.png" width="100%" alt="Advanced LLM Scientific Research System Architecture">
       </a>
     </td>
   </tr>
