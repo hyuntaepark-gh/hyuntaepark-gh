@@ -376,10 +376,9 @@
 </table>
 
 ### 🔬 Applied AI Research Lab
-
 <table>
   <tr>
-    <td width="55%" valign="top">
+    <td width="58%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/RESEARCH%20LAB-1D4ED8?style=flat-square" alt="Research Lab">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -391,18 +390,20 @@
         <li>PyTorch &amp; NLP prototyping</li>
         <li>Reproducible experiment layout</li>
       </ul>
-      <p><code>PyTorch</code> <code>NLP</code> <code>Research</code></p>
+      <p>
+        <code>PyTorch</code> <code>NLP</code> <code>Research</code>
+      </p>
       <a href="https://github.com/hyuntaepark-gh/Applied-AI-Research-Lab">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="45%" valign="middle" align="center">
-      <em>Preview coming soon</em>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/Applied-AI-Research-Lab">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/Applied-AI-Research-Lab/main/images/research_lab_overview.png" width="100%" alt="Applied AI Research Lab Overview">
+      </a>
     </td>
   </tr>
 </table>
-
-</details>
 
 ---
 
