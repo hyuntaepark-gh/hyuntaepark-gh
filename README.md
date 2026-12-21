@@ -442,7 +442,7 @@
 ### 🛒 Olist SQL Analytics
 <table>
   <tr>
-    <td width="55%" valign="top">
+    <td width="58%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/SQL%20ANALYTICS-1D4ED8?style=flat-square" alt="SQL Analytics">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -459,8 +459,10 @@
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="45%" valign="middle" align="center">
-      <em>Preview coming soon</em>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/Olist-SQL-Analytics">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/Olist-SQL-Analytics/main/docs/schema/ERD_Olist_Schema.png" width="100%" alt="Olist SQL Schema ERD">
+      </a>
     </td>
   </tr>
 </table>
@@ -468,7 +470,7 @@
 ### ☁️ AWS SQL Database Analytics
 <table>
   <tr>
-    <td width="55%" valign="top">
+    <td width="58%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/CLOUD%20SQL-1D4ED8?style=flat-square" alt="Cloud SQL">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -485,8 +487,10 @@
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="45%" valign="middle" align="center">
-      <em>Preview coming soon</em>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/AWS-SQL-Database-Analytics">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/AWS-SQL-Database-Analytics/main/screenshots/01-system-architecture-diagram.png" width="100%" alt="AWS SQL System Architecture">
+      </a>
     </td>
   </tr>
 </table>
@@ -520,7 +524,7 @@
 ### 🏢 SAP S/4HANA Labs
 <table>
   <tr>
-    <td width="55%" valign="top">
+    <td width="58%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/ERP%20LABS-1D4ED8?style=flat-square" alt="ERP Labs">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -537,8 +541,10 @@
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="45%" valign="middle" align="center">
-      <em>Preview coming soon</em>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/SAP-S4HANA-Labs">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/SAP-S4HANA-Labs/main/screenshot/SAP_EasyAccess_MainMenu.png" width="100%" alt="SAP S/4HANA Main Menu">
+      </a>
     </td>
   </tr>
 </table>
