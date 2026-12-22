@@ -10,28 +10,6 @@
 
   <a href="https://www.linkedin.com/in/hyuntae-park-in">
     <img
-      src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat&logo=linkedin&logoColor=white"
-      alt="LinkedIn">
-  </a>
-  &nbsp;&nbsp;&nbsp;
-
-  <a href="mailto:hyuntae.park.j@gmail.com">
-    <img
-      src="https://img.shields.io/badge/GMAIL-EA4335?style=flat&logo=gmail&logoColor=white"
-      alt="Gmail">
-  </a>
-</p>
-
-<p>
-  <a href="https://hyuntaepark-gh.github.io/">
-    <img
-      src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=flat&logo=googlechrome&logoColor=white"
-      alt="Portfolio">
-  </a>
-  &nbsp;&nbsp;&nbsp;
-
-  <a href="https://www.linkedin.com/in/hyuntae-park-in">
-    <img
       src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzSDVjLTEuMSAwLTIgLjktMiAydjE0YzAgMS4xLjkgMiAyIDJoMTRjMS4xIDAgMi0uOSAyLTJWNWMwLTEuMS0uOS0yLTItMnpNOCAxOUg1VjloM3YxMHptLTEuNS0xMS4zYy0xIDAtMS44LS44LTEuOC0xLjhTODUuNiA0LjEgNi41IDQuMWMxLjggMCAxLjguOCAxLjggMS44IDAgMS0uOCAxLjgtMS44IDEuOHpNMTkgMTloLTN2LTUuNmMwLTEuMyAwLTMtMS44LTMtMS44IDAtMi4xIDEuNC0yLjEgMi45VjE5aC0zVjl2M2MuNC0uOCAxLjUtMiAzLjEtMiAzLjMgMCAzLjkgMi4yIDMuOSA1VjE5eiIvPjwvc3ZnPg=="
       alt="LinkedIn">
   </a>
