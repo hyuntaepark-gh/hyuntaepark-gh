@@ -1,9 +1,10 @@
-<table>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
   <tr>
-    <td valign="middle" width="52%">
-      <h1 style="margin: 0; border: none; padding: 0;">Hi, I'm Hyuntae Park 👋</h1>
+    <td valign="middle" width="44%">
+      <strong><font size="6">Hi, I'm Hyuntae Park 👋</font></strong>
     </td>
-    <td valign="middle" align="right" width="48%">
+    <td width="16%"></td>
+    <td valign="middle" align="right" width="40%">
       <a href="https://hyuntaepark-gh.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
       <a href="https://www.linkedin.com/in/hyuntae-park-in"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
       <a href="mailto:hyuntae.park.j@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
