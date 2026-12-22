@@ -1,3 +1,30 @@
+<table>
+  <tr>
+    <td valign="middle">
+      <h1 style="margin: 0; border: none; padding: 0;">Hi, I'm Hyuntae Park 👋</h1>
+    </td>
+    <td valign="middle" align="right">
+      <a href="https://hyuntaepark-gh.github.io/">
+        <img
+          src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"
+          alt="Portfolio">
+      </a>
+      &nbsp;
+      <a href="https://www.linkedin.com/in/hyuntae-park-in">
+        <img
+          src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+          alt="LinkedIn">
+      </a>
+      &nbsp;
+      <a href="mailto:hyuntae.park.j@gmail.com">
+        <img
+          src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
+          alt="Gmail">
+      </a>
+    </td>
+  </tr>
+</table>
+
 <h1>Hi, I'm Hyuntae Park 👋</h1>
 
 <p>
