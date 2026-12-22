@@ -351,7 +351,7 @@
       <p>
         <img src="https://img.shields.io/badge/SPORTS%20ANALYTICS-1D4ED8?style=flat-square" alt="Sports Analytics">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
-        <img src="https://img.shields.io/badge/2025%20%2D%202026-15803D?style=flat-square" alt="2025 - 2026">
+        <img src="https://img.shields.io/badge/2025%E2%80%932026-15803D?style=flat-square" alt="2025-2026">
       </p>
       <p>Team tactical style profiling with PCA and match outcome prediction modeling for EPL.</p>
       <ul>
@@ -368,7 +368,7 @@
     </td>
     <td width="42%" valign="middle" align="center">
       <a href="https://github.com/hyuntaepark-gh/EPL-Team-Style-Analysis-Match-Prediction-System">
-        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/EPL-Team-Style-Analysis-Match-Prediction-System/main/images/epl_pca_team_styles.png" width="100%" alt="EPL PCA Team Styles">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/EPL-Team-Style-Analysis-Match-Prediction-System/main/screenshot/epl_pca_team_styles.png" width="100%" alt="EPL PCA Team Styles">
       </a>
     </td>
   </tr>
@@ -489,7 +489,7 @@
     </td>
     <td width="42%" valign="middle" align="center">
       <a href="https://github.com/hyuntaepark-gh/AWS-SQL-Database-Analytics">
-        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/AWS-SQL-Database-Analytics/main/images/01-system-architecture-diagram.png" width="100%" alt="AWS SQL System Architecture">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/AWS-SQL-Database-Analytics/main/screenshots/01-system-architecture-diagram.png" width="100%" alt="AWS SQL System Architecture">
       </a>
     </td>
   </tr>
