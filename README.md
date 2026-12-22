@@ -1,29 +1,5 @@
 <h1>Hi, I'm Hyuntae Park 👋</h1>
 
-# Hyuntae Park
-**Data & Decision Intelligence** · Analytics Engineering & Applied AI
-
-[Portfolio](https://hyuntaepark-gh.github.io/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/hyuntae-park-in) &nbsp;·&nbsp; [hyuntae.park.j@gmail.com](mailto:hyuntae.park.j@gmail.com)
-
-> Turning raw operational data into decision-ready systems — SQL warehouses, cost-sensitive ML, live analytics apps, and evidence-grounded AI.
-
-| Institution | Degree | Focus |
-| :--- | :--- | :--- |
-| **Rutgers University** | M.S. Information Technology &amp; Analytics | Systems, analytics &amp; modeling |
-| **Baruch College** | B.B.A. in Marketing Analytics | Consumer &amp; revenue insights |
-
-<details>
-<summary><strong>Toolkit &amp; Stack</strong> — <em>Python, SQL, R, LLM/RAG, FastAPI, React, AWS, Tableau, SAP</em></summary>
-
-<br>
-
-- **Analytics &amp; ML:** Python, SQL, R, Pandas, NumPy, Scikit-learn, PyTorch, LLM / OpenAI
-- **Data &amp; Apps:** PostgreSQL, MySQL, MariaDB, FastAPI, React, Docker
-- **Cloud &amp; BI:** AWS, Render, Linux, Tableau, Power BI, Excel
-- **Enterprise:** SAP S/4HANA, QuickBooks, Git, VS Code, Jupyter
-
-</details>
-
 <p>
   <a href="https://hyuntaepark-gh.github.io/">
     <img
