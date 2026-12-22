@@ -545,7 +545,7 @@
     </td>
     <td width="42%" valign="middle" align="center">
       <a href="https://github.com/hyuntaepark-gh/SAP-S4HANA-Labs">
-        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/SAP-S4HANA-Labs/main/images/SAP_EasyAccess_MainMenu.png" width="100%" alt="SAP S/4HANA Main Menu">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/SAP-S4HANA-Labs/main/screenshot/SAP_EasyAccess_MainMenu.png" width="100%" alt="SAP S/4HANA Main Menu">
       </a>
     </td>
   </tr>
