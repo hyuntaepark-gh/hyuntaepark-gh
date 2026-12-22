@@ -344,14 +344,14 @@
   </tr>
 </table>
 
-### ⚽ EPL Team Style Analysis & Match Prediction
+### ⚽ EPL Team Style Analysis &amp; Match Prediction
 <table>
   <tr>
     <td width="58%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/SPORTS%20ANALYTICS-1D4ED8?style=flat-square" alt="Sports Analytics">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
-        <img src="https://img.shields.io/badge/2025%E2%80%932026-15803D?style=flat-square" alt="2025-2026">
+        <img src="https://img.shields.io/badge/2025%E2%80%932026-15803D?style=flat-square" alt="2025–2026">
       </p>
       <p>Team tactical style profiling with PCA and match outcome prediction modeling for EPL.</p>
       <ul>
@@ -448,7 +448,7 @@
       <p>
         <img src="https://img.shields.io/badge/SQL%20ANALYTICS-1D4ED8?style=flat-square" alt="SQL Analytics">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
-        <img src="https://img.shields.io/badge/2025%20%2D%202026-15803D?style=flat-square" alt="2025 - 2026">
+        <img src="https://img.shields.io/badge/2025%E2%80%932026-15803D?style=flat-square" alt="2025–2026">
       </p>
       <p>Cohort retention, funnel &amp; delivery risk KPIs.</p>
       <ul>
