@@ -1,8 +1,8 @@
-  <tr>
-    <td valign="middle" width="42%">
-      <strong><font size="6">Hi, I'm Hyuntae Park 👋</font></strong>
+<tr>
+    <td valign="middle" width="38%">
+      <strong><font size="5">Hi, I'm Hyuntae Park 👋</font></strong>
     </td>
-    <td width="18%"></td>
+    <td width="22%"></td>
     <td valign="middle" align="right" width="40%">
       <a href="https://hyuntaepark-gh.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
       <a href="https://www.linkedin.com/in/hyuntae-park-in"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
