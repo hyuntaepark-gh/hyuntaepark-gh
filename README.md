@@ -1,5 +1,52 @@
 <h1>Hi, I'm Hyuntae Park 👋</h1>
 
+<table>
+  <tr>
+    <td colspan="2" style="padding: 20px 24px; border-left: 4px solid #6D28D9;">
+      <h1 style="margin: 0 0 6px 0; border: none; padding: 0;">Hyuntae Park</h1>
+      <p style="margin: 0 0 14px 0; font-size: 15px;">
+        <strong>Data &amp; Decision Intelligence</strong> &nbsp;·&nbsp; Analytics Engineering &amp; Applied AI
+      </p>
+      <p style="margin: 0 0 16px 0;">
+        I turn messy operational data into decision-ready systems — spanning SQL warehouses, predictive &amp; cost-sensitive modeling, live analytics apps, and evidence-grounded AI.
+      </p>
+      <p style="margin: 0;">
+        <a href="https://hyuntaepark-gh.github.io/">
+          <img src="https://img.shields.io/badge/PORTFOLIO-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
+        </a>
+        &nbsp;
+        <a href="https://www.linkedin.com/in/hyuntae-park-in">
+          <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+        </a>
+        &nbsp;
+        <a href="mailto:hyuntae.park.j@gmail.com">
+          <img src="https://img.shields.io/badge/EMAIL-111827?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./img/rutgers-logo.png" height="32" alt="Rutgers University" align="middle">
+      &nbsp;<strong>Rutgers University</strong><br>
+      <sub>M.S. Information Technology &amp; Analytics</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./img/baruch-logo.png" height="32" alt="Baruch College" align="middle">
+      &nbsp;<strong>Baruch College</strong><br>
+      <sub>B.B.A. in Marketing Analytics</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <code>Data Analytics</code> &nbsp;
+      <code>Data Engineering</code> &nbsp;
+      <code>SQL &amp; Databases</code> &nbsp;
+      <code>Decision Intelligence &amp; AI</code>
+    </td>
+  </tr>
+</table>
+
 <p>
   <a href="https://hyuntaepark-gh.github.io/">
     <img
