@@ -155,6 +155,36 @@
 
 ---
 
+### 🏭 Warehouse Shipment Forecasting
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/TIME--SERIES-1D4ED8?style=flat-square" alt="Time-Series">
+        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
+      </p>
+      <p>Operational analytics, uncertainty &amp; decision support for shipment demand.</p>
+      <ul>
+        <li>Multi-horizon shipment demand forecasting</li>
+        <li>Uncertainty intervals &amp; risk signals</li>
+        <li>Decision-support evaluation metrics</li>
+      </ul>
+      <p><code>Time-Series</code> <code>Python</code> <code>Forecasting</code></p>
+      <a href="https://ai-warehouse-shipment-forecasting.onrender.com/">
+        <img src="https://img.shields.io/badge/LIVE%20DEMO%20%E2%86%97-DC2626?style=for-the-badge" alt="Live Demo">
+      </a>
+    </td>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://ai-warehouse-shipment-forecasting.onrender.com/">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting/main/images/01_Web_Application_Overview.png" width="100%" alt="Warehouse Shipment Forecasting Preview">
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ### 🗄️ End-to-End Retail Data Warehouse
 <table>
   <tr>
@@ -244,36 +274,6 @@
     <td width="42%" valign="middle" align="center">
       <a href="https://github.com/hyuntaepark-gh/Advanced-LLM-Scientific-Research-System">
         <img src="https://raw.githubusercontent.com/hyuntaepark-gh/Advanced-LLM-Scientific-Research-System/main/images/01_Scientific_Research_System_Architecture.png" width="100%" alt="Advanced LLM Scientific Research System Architecture">
-      </a>
-    </td>
-  </tr>
-</table>
-
----
-
-### 🏭 Warehouse Shipment Forecasting
-<table>
-  <tr>
-    <td width="58%" valign="top">
-      <p>
-        <img src="https://img.shields.io/badge/TIME--SERIES-1D4ED8?style=flat-square" alt="Time-Series">
-        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
-        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
-      </p>
-      <p>Operational analytics, uncertainty &amp; decision support for shipment demand.</p>
-      <ul>
-        <li>Multi-horizon shipment demand forecasting</li>
-        <li>Uncertainty intervals &amp; risk signals</li>
-        <li>Decision-support evaluation metrics</li>
-      </ul>
-      <p><code>Time-Series</code> <code>Python</code> <code>Forecasting</code></p>
-      <a href="https://ai-warehouse-shipment-forecasting.onrender.com/">
-        <img src="https://img.shields.io/badge/LIVE%20DEMO%20%E2%86%97-DC2626?style=for-the-badge" alt="Live Demo">
-      </a>
-    </td>
-    <td width="42%" valign="middle" align="center">
-      <a href="https://ai-warehouse-shipment-forecasting.onrender.com/">
-        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting/main/images/01_Web_Application_Overview.png" width="100%" alt="Warehouse Shipment Forecasting Preview">
       </a>
     </td>
   </tr>
