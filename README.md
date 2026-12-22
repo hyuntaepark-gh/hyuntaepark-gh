@@ -474,7 +474,7 @@
       <p>
         <img src="https://img.shields.io/badge/CLOUD%20SQL-1D4ED8?style=flat-square" alt="Cloud SQL">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
-        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
+        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2025">
       </p>
       <p>Relational schema design and query analytics.</p>
       <ul>
@@ -502,7 +502,7 @@
       <p>
         <img src="https://img.shields.io/badge/BI%20DASHBOARDS-1D4ED8?style=flat-square" alt="BI Dashboards">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
-        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
+        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2025">
       </p>
       <p>Interactive dashboards and executive storytelling.</p>
       <ul>
@@ -530,7 +530,7 @@
       <p>
         <img src="https://img.shields.io/badge/ERP%20LABS-1D4ED8?style=flat-square" alt="ERP Labs">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
-        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
+        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2025">
       </p>
       <p>Enterprise workflows and business operations.</p>
       <ul>
