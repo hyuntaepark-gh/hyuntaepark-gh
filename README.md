@@ -416,7 +416,7 @@
 ### 📉 Churn Decision Analytics
 <table>
   <tr>
-    <td width="55%" valign="top">
+    <td width="58%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/DECISION%20ML-1D4ED8?style=flat-square" alt="Decision ML">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -433,8 +433,10 @@
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="45%" valign="middle" align="center">
-      <em>Preview coming soon</em>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/Customer-Churn-Decision-Analytics">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/Customer-Churn-Decision-Analytics/main/images/02_contract_service_heatmap.png" width="100%" alt="Contract x Internet Service Churn Heatmap">
+      </a>
     </td>
   </tr>
 </table>
