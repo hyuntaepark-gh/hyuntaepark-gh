@@ -567,7 +567,7 @@
       <p>
         <img src="https://img.shields.io/badge/EDA%20%26%20SCRAPING-1D4ED8?style=flat-square" alt="EDA & Scraping">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
-        <img src="https://img.shields.io/badge/REFERENCE-15803D?style=flat-square" alt="Reference">
+        <img src="https://img.shields.io/badge/2020-15803D?style=flat-square" alt="2020">
       </p>
       <p>Web scraping and flight delay patterns.</p>
       <ul>
@@ -594,7 +594,7 @@
       <p>
         <img src="https://img.shields.io/badge/REGRESSION-1D4ED8?style=flat-square" alt="Regression">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
-        <img src="https://img.shields.io/badge/REFERENCE-15803D?style=flat-square" alt="Reference">
+        <img src="https://img.shields.io/badge/2020-15803D?style=flat-square" alt="2020">
       </p>
       <p>Financial indicators and trend modeling.</p>
       <ul>
@@ -621,7 +621,7 @@
       <p>
         <img src="https://img.shields.io/badge/SABERMETRICS-1D4ED8?style=flat-square" alt="Sabermetrics">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
-        <img src="https://img.shields.io/badge/REFERENCE-15803D?style=flat-square" alt="Reference">
+        <img src="https://img.shields.io/badge/2025-15803D?style=flat-square" alt="2025">
       </p>
       <p>Player valuation and statistical baselines.</p>
       <ul>
