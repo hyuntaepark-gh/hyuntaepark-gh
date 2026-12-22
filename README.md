@@ -474,7 +474,7 @@
       <p>
         <img src="https://img.shields.io/badge/CLOUD%20SQL-1D4ED8?style=flat-square" alt="Cloud SQL">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
-        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2025">
+        <img src="https://img.shields.io/badge/2025-15803D?style=flat-square" alt="2025">
       </p>
       <p>Relational schema design and query analytics.</p>
       <ul>
@@ -489,7 +489,7 @@
     </td>
     <td width="42%" valign="middle" align="center">
       <a href="https://github.com/hyuntaepark-gh/AWS-SQL-Database-Analytics">
-        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/AWS-SQL-Database-Analytics/main/screenshots/01-system-architecture-diagram.png" width="100%" alt="AWS SQL System Architecture">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/AWS-SQL-Database-Analytics/main/images/01-system-architecture-diagram.png" width="100%" alt="AWS SQL System Architecture">
       </a>
     </td>
   </tr>
@@ -502,7 +502,7 @@
       <p>
         <img src="https://img.shields.io/badge/BI%20DASHBOARDS-1D4ED8?style=flat-square" alt="BI Dashboards">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
-        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2025">
+        <img src="https://img.shields.io/badge/2025-15803D?style=flat-square" alt="2025">
       </p>
       <p>Interactive dashboards and executive storytelling.</p>
       <ul>
@@ -530,7 +530,7 @@
       <p>
         <img src="https://img.shields.io/badge/ERP%20LABS-1D4ED8?style=flat-square" alt="ERP Labs">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
-        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2025">
+        <img src="https://img.shields.io/badge/2025-15803D?style=flat-square" alt="2025">
       </p>
       <p>Enterprise workflows and business operations.</p>
       <ul>
@@ -545,7 +545,7 @@
     </td>
     <td width="42%" valign="middle" align="center">
       <a href="https://github.com/hyuntaepark-gh/SAP-S4HANA-Labs">
-        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/SAP-S4HANA-Labs/main/screenshot/SAP_EasyAccess_MainMenu.png" width="100%" alt="SAP S/4HANA Main Menu">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/SAP-S4HANA-Labs/main/images/SAP_EasyAccess_MainMenu.png" width="100%" alt="SAP S/4HANA Main Menu">
       </a>
     </td>
   </tr>
