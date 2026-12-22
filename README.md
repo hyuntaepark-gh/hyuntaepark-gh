@@ -498,7 +498,7 @@
 ### 📈 Tableau Visualization Projects
 <table>
   <tr>
-    <td width="55%" valign="top">
+    <td width="58%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/BI%20DASHBOARDS-1D4ED8?style=flat-square" alt="BI Dashboards">
         <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
@@ -515,8 +515,10 @@
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
     </td>
-    <td width="45%" valign="middle" align="center">
-      <em>Preview coming soon</em>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/Tableau-Visualization-Projects">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/Tableau-Visualization-Projects/main/3-nba-scoring-evolution-player-similarity/images/1.%20Hans%20Rosling%20Gapminder.jpg" width="100%" alt="Tableau Gapminder Dashboard Preview">
+      </a>
     </td>
   </tr>
 </table>
