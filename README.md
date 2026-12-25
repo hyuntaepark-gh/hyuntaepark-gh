@@ -4,49 +4,28 @@
 
 <p>
   <a href="https://hyuntaepark-gh.github.io/">
-    <img
-      src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=flat&logo=googlechrome&logoColor=white"
-      alt="Portfolio"
-      height="32">
+    <img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" height="32">
   </a>
   &nbsp;&nbsp;&nbsp;
-
   <a href="https://www.linkedin.com/in/hyuntae-park-in">
-    <img
-      src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzSDVjLTEuMSAwLTIgLjktMiAydjE0YzAgMS4xLjkgMiAyIDJoMTRjMS4xIDAgMi0uOSAyLTJWNWMwLTEuMS0uOS0yLTItMnpNOCAxOUg1VjloM3YxMHptLTEuNS0xMS4zYy0xIDAtMS44LS44LTEuOC0xLjhTODUuNiA0LjEgNi41IDQuMWMxLjggMCAxLjguOCAxLjggMS44IDAgMS0uOCAxLjgtMS44IDEuOHpNMTkgMTloLTN2LTUuNmMwLTEuMyAwLTMtMS44LTMtMS44IDAtMi4xIDEuNC0yLjEgMi45VjE5aC0zVjl2M2MuNC0uOCAxLjUtMiAzLjEtMiAzLjMgMCAzLjkgMi4yIDMuOSA1VjE5eiIvPjwvc3ZnPg=="
-      alt="LinkedIn"
-      height="32">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzSDVjLTEuMSAwLTIgLjktMiAydjE0YzAgMS4xLjkgMiAyIDJoMTRjMS4xIDAgMi0uOSAyLTJWNWMwLTEuMS0uOS0yLTItMnpNOCAxOUg1VjloM3YxMHptLTEuNS0xMS4zYy0xIDAtMS44LS44LTEuOC0xLjhTODUuNiA0LjEgNi41IDQuMWMxLjggMCAxLjguOCAxLjggMS44IDAgMS0uOCAxLjgtMS44IDEuOHpNMTkgMTloLTN2LTUuNmMwLTEuMyAwLTMtMS44LTMtMS44IDAtMi4xIDEuNC0yLjEgMi45VjE5aC0zVjl2M2MuNC0uOCAxLjUtMiAzLjEtMiAzLjMgMCAzLjkgMi4yIDMuOSA1VjE5eiIvPjwvc3ZnPg==" alt="LinkedIn" height="32">
   </a>
   &nbsp;&nbsp;&nbsp;
-
   <a href="mailto:hyuntae.park.j@gmail.com">
-    <img
-      src="https://img.shields.io/badge/GMAIL-EA4335?style=flat&logo=gmail&logoColor=white"
-      alt="Gmail"
-      height="32">
+    <img src="https://img.shields.io/badge/GMAIL-EA4335?style=flat&logo=gmail&logoColor=white" alt="Gmail" height="32">
   </a>
 </p>
 
 <br>
 
 <p>
-  <img
-    src="./img/rutgers-logo.png"
-    height="38"
-    alt="Rutgers University"
-    align="middle">
+  <img src="./img/rutgers-logo.png" height="38" alt="Rutgers University" align="middle">
   &nbsp;
   <strong>Rutgers University</strong>
   &nbsp;—&nbsp;
   M.S. Information Technology &amp; Analytics
-
   <br>
-
-  <img
-    src="./img/baruch-logo.png"
-    height="38"
-    alt="Baruch College"
-    align="middle">
+  <img src="./img/baruch-logo.png" height="38" alt="Baruch College" align="middle">
   &nbsp;
   <strong>Baruch College</strong>
   &nbsp;—&nbsp;
@@ -66,10 +45,9 @@
 </p>
 
 <p>
-  I build end-to-end data systems that turn raw information into actionable insights — from data pipelines and analytics engineering to predictive modeling, real-time applications, and evidence-grounded AI.
-
+  I build end-to-end data solutions that transform complex data into actionable business insights, reliable analytics infrastructure, and intelligent decision-support systems.
   <br>
-  My work focuses on building reliable, reproducible, and decision-oriented data solutions across business analytics, scientific research, and applied machine learning.
+  My work spans SQL-based data warehousing, data modeling, business intelligence, predictive analytics, and applied AI, with a focus on reproducibility, data quality, and business impact.
 </p>
 
 <hr>
@@ -77,6 +55,7 @@
 ## 🔧 Skills &amp; Tools
 
 ### Programming &amp; Analytics
+
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="26" alt="Python" align="middle"> <strong>Python</strong>&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="26" alt="SQL" align="middle"> <strong>SQL</strong>&nbsp;&nbsp;&nbsp;
@@ -87,12 +66,14 @@
 </p>
 
 ### AI &amp; ML
+
 <p>
   <img src="./img/openai-logo.png" height="26" alt="OpenAI" align="middle"> <strong>LLM / OpenAI</strong>&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" height="26" alt="PyTorch" align="middle"> <strong>PyTorch</strong>
 </p>
 
 ### Data Engineering &amp; Development
+
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="26" alt="PostgreSQL" align="middle"> <strong>PostgreSQL</strong>&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="26" alt="MySQL" align="middle"> <strong>MySQL</strong>&nbsp;&nbsp;&nbsp;
@@ -103,6 +84,7 @@
 </p>
 
 ### Cloud &amp; BI
+
 <p>
   <img src="./img/aws-logo.png" height="26" alt="AWS" align="middle"> <strong>AWS</strong>&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/render/46E3B7" height="26" alt="Render" align="middle"> <strong>Render</strong>&nbsp;&nbsp;&nbsp;
@@ -113,6 +95,7 @@
 </p>
 
 ### Enterprise &amp; Development Tools
+
 <p>
   <img src="https://cdn.simpleicons.org/sap/0FAAFF" height="26" alt="SAP" align="middle"> <strong>SAP S/4HANA</strong>&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/quickbooks/2CA01C" height="26" alt="QuickBooks" align="middle"> <strong>QuickBooks</strong>&nbsp;&nbsp;&nbsp;
@@ -121,13 +104,31 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" height="26" alt="Jupyter" align="middle"> <strong>Jupyter</strong>
 </p>
 
+### Core Methodologies
+
+<p>
+  <code>ETL / ELT</code>
+  <code>Dimensional Modeling</code>
+  <code>Star Schema</code>
+  <code>Data Quality</code>
+  <code>KPI Modeling &amp; Validation</code>
+  <code>SQL Optimization</code>
+  <code>Forecasting</code>
+  <code>Statistical Analysis</code>
+  <code>Data Visualization</code>
+  <code>Decision Intelligence</code>
+</p>
+
 <hr>
 
 ## 🚀 Featured Projects
 
+[Explore all 18 case studies →](https://hyuntaepark-gh.github.io/projects/)
+
 ---
 
 ### ⚾ Baseball Live Analytics
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -143,11 +144,12 @@
         <li>Trade and transaction tracking</li>
         <li>API-driven data integration and interactive UI</li>
       </ul>
-      <p>
-        <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>React</code> <code>REST APIs</code>
-      </p>
+      <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>React</code> <code>REST APIs</code></p>
       <a href="https://baseball-live-analytics.onrender.com/">
         <img src="https://img.shields.io/badge/LIVE%20DEMO%20%E2%86%97-DC2626?style=for-the-badge" alt="Live Demo">
+      </a>
+      <a href="https://hyuntaepark-gh.github.io/projects/baseball-live-analytics/">
+        <img src="https://img.shields.io/badge/CASE%20STUDY%20%E2%86%97-2563EB?style=for-the-badge" alt="Case Study">
       </a>
     </td>
     <td width="42%" valign="middle" align="center">
@@ -161,6 +163,7 @@
 ---
 
 ### 🏭 Warehouse Shipment Forecasting
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -175,10 +178,16 @@
         <li>Uncertainty intervals &amp; risk signals</li>
         <li>Decision-support evaluation metrics</li>
       </ul>
-      <p><strong>Evaluation:</strong> Rolling 1-week WAPE of 12.48% (XGBoost) vs. 19.00% (naive baseline) across 51 matched weeks in 2016.</p>
+      <p><strong>Evaluation:</strong> Rolling 1-week WAPE of 12.48% (XGBoost) vs. 19.00% (naive baseline) across 51 matched weeks in 2016 (6.52 percentage points lower).</p>
       <p><code>Time-Series</code> <code>Python</code> <code>Forecasting</code></p>
       <a href="https://ai-warehouse-shipment-forecasting.onrender.com/">
         <img src="https://img.shields.io/badge/LIVE%20DEMO%20%E2%86%97-DC2626?style=for-the-badge" alt="Live Demo">
+      </a>
+      <a href="https://github.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting">
+        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+      <a href="https://hyuntaepark-gh.github.io/projects/ai-warehouse-shipment-forecasting/">
+        <img src="https://img.shields.io/badge/CASE%20STUDY%20%E2%86%97-2563EB?style=for-the-badge" alt="Case Study">
       </a>
     </td>
     <td width="42%" valign="middle" align="center">
@@ -192,6 +201,7 @@
 ---
 
 ### 🗄️ End-to-End Retail Data Warehouse
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -206,11 +216,13 @@
         <li>Designed star-schema fact and dimension models</li>
         <li>Standardized revenue, order, customer, and AOV metrics</li>
       </ul>
-      <p>
-        <code>PostgreSQL</code> <code>SQL</code> <code>ETL / ELT</code> <code>Star Schema</code>
-      </p>
+      <p><strong>Engineering scope:</strong> 3 analytics layers and 4 standardized business metrics (revenue, orders, customers, AOV), with SQL validation for integrity and reconciliation. The repository documents the sequential PostgreSQL build and analytics modules.</p>
+      <p><code>PostgreSQL</code> <code>SQL</code> <code>ETL / ELT</code> <code>Star Schema</code></p>
       <a href="https://github.com/hyuntaepark-gh/End-To-End-Retail-Data-Warehouse">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+      <a href="https://hyuntaepark-gh.github.io/projects/end-to-end-retail-data-warehouse/">
+        <img src="https://img.shields.io/badge/CASE%20STUDY%20%E2%86%97-2563EB?style=for-the-badge" alt="Case Study">
       </a>
     </td>
     <td width="42%" valign="middle" align="center">
@@ -224,6 +236,7 @@
 ---
 
 ### 🧠 AI Executive KPI Intelligence Micro-SaaS
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -239,11 +252,13 @@
         <li>AI-assisted executive reporting</li>
         <li>REST APIs, async jobs, and containerized infrastructure</li>
       </ul>
-      <p>
-        <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Docker</code> <code>LLM</code>
-      </p>
+      <p><strong>Technical evidence:</strong> 9 documented API routes spanning KPI analysis, scenarios, dashboard data, async jobs and demo seeding. The repository reports API latency of approximately 400–600 ms and SQL query execution under 200 ms; benchmark environment is unspecified.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Docker</code> <code>LLM</code></p>
       <a href="https://github.com/hyuntaepark-gh/AI-Executive-KPI-Intelligence-Micro-SaaS">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+      <a href="https://hyuntaepark-gh.github.io/projects/ai-executive-kpi-intelligence-micro-saas/">
+        <img src="https://img.shields.io/badge/CASE%20STUDY%20%E2%86%97-2563EB?style=for-the-badge" alt="Case Study">
       </a>
     </td>
     <td width="42%" valign="middle" align="center">
@@ -257,6 +272,7 @@
 ---
 
 ### 🔬 Advanced LLM Scientific Research System
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -270,11 +286,13 @@
         <li>Hybrid retrieval (BM25, TF-IDF, semantic ranking) &amp; paper/citation comparison</li>
         <li>Evidence verification and reproducible evaluation pipelines</li>
       </ul>
-      <p>
-        <code>Python</code> <code>RAG</code> <code>Information Retrieval</code> <code>LLM</code> <code>Evaluation</code>
-      </p>
+      <p><strong>Research scope:</strong> 3 retrieval approaches (BM25, TF-IDF and semantic ranking), with evidence verification and reproducible evaluation workflows.</p>
+      <p><code>Python</code> <code>RAG</code> <code>Information Retrieval</code> <code>LLM</code> <code>Evaluation</code></p>
       <a href="https://github.com/hyuntaepark-gh/Advanced-LLM-Scientific-Research-System">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+      <a href="https://hyuntaepark-gh.github.io/projects/scientific-literature-research-framework/">
+        <img src="https://img.shields.io/badge/CASE%20STUDY%20%E2%86%97-2563EB?style=for-the-badge" alt="Case Study">
       </a>
     </td>
     <td width="42%" valign="middle" align="center">
@@ -293,12 +311,13 @@
 <br>
 
 ### 🛡️ Malware Guard AI
+
 <table>
   <tr>
     <td width="58%" valign="top">
       <p>
         <img src="https://img.shields.io/badge/SECURITY%20ML-1D4ED8?style=flat-square" alt="Security ML">
-        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/ACADEMIC%20TEAM%20PROJECT-6D28D9?style=flat-square" alt="Academic Team Project">
         <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
       </p>
       <p>Cost-sensitive malware detection and explainable model evaluation under low false-positive constraints.</p>
@@ -307,11 +326,13 @@
         <li>Cost-sensitive modeling and family-level error analysis</li>
         <li>SHAP global and case-level interpretability</li>
       </ul>
-      <p>
-        <code>Python</code> <code>LightGBM</code> <code>SHAP</code> <code>Security ML</code>
-      </p>
+      <p><strong>Reported evaluation:</strong> LightGBM ROC-AUC of 0.986 and 83.9% recall at 1.05% observed test FPR on 200,000 EMBER2018 test files. The repository includes a chronological split, a reproducible notebook and unit tests.</p>
+      <p><code>Python</code> <code>LightGBM</code> <code>SHAP</code> <code>Security ML</code></p>
       <a href="https://github.com/hyuntaepark-gh/Malware-Guard-AI">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+      <a href="https://hyuntaepark-gh.github.io/projects/malware-guard-ai/">
+        <img src="https://img.shields.io/badge/CASE%20STUDY%20%E2%86%97-2563EB?style=for-the-badge" alt="Case Study">
       </a>
     </td>
     <td width="42%" valign="middle" align="center">
@@ -323,6 +344,7 @@
 </table>
 
 ### ⚾ MLB Statcast Analytics
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -341,6 +363,9 @@
       <a href="https://github.com/hyuntaepark-gh/MLB-Statcast-Comprehensive-Analytics">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
+      <a href="https://hyuntaepark-gh.github.io/projects/mlb-statcast-analytics/">
+        <img src="https://img.shields.io/badge/CASE%20STUDY%20%E2%86%97-2563EB?style=for-the-badge" alt="Case Study">
+      </a>
     </td>
     <td width="42%" valign="middle" align="center">
       <a href="https://github.com/hyuntaepark-gh/MLB-Statcast-Comprehensive-Analytics">
@@ -351,6 +376,7 @@
 </table>
 
 ### ⚽ EPL Team Style Analysis &amp; Match Prediction
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -365,11 +391,12 @@
         <li>Match feature engineering and predictive modeling</li>
         <li>Tactical comparison across squads</li>
       </ul>
-      <p>
-        <code>Python</code> <code>PCA</code> <code>ML</code> <code>Sports Analytics</code>
-      </p>
+      <p><code>Python</code> <code>PCA</code> <code>ML</code> <code>Sports Analytics</code></p>
       <a href="https://github.com/hyuntaepark-gh/EPL-Team-Style-Analysis-Match-Prediction-System">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+      <a href="https://hyuntaepark-gh.github.io/projects/epl-team-style-match-prediction/">
+        <img src="https://img.shields.io/badge/CASE%20STUDY%20%E2%86%97-2563EB?style=for-the-badge" alt="Case Study">
       </a>
     </td>
     <td width="42%" valign="middle" align="center">
@@ -381,6 +408,7 @@
 </table>
 
 ### 🧬 IDC Adversarial Robustness
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -393,13 +421,15 @@
       <ul>
         <li>Clean vs. adversarial accuracy and IDC+ recall evaluation</li>
         <li>Attack-strength and false-negative rate analysis across models</li>
-        <li>Robustness and inference latency trade-offs</li>
+        <li>Adversarial defense, calibration, and clean-accuracy trade-offs</li>
       </ul>
-      <p>
-        <code>Adversarial ML</code> <code>CNN</code> <code>FGSM</code> <code>PGD</code> <code>Model Evaluation</code>
-      </p>
+      <p><strong>Reported evaluation:</strong> 277,524 histopathology patches; 3 architectures compared on 51,622 internal test patches. In a separate 384-patch defense experiment, PGD-trained CNN achieved 70.31% accuracy under stronger PGD versus 0.00% for FGSM-trained CNN. Retrospective patch-level research; not clinically validated.</p>
+      <p><code>Adversarial ML</code> <code>CNN</code> <code>FGSM</code> <code>PGD</code> <code>Model Evaluation</code></p>
       <a href="https://github.com/hyuntaepark-gh/IDC-Adversarial-Robustness">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+      <a href="https://hyuntaepark-gh.github.io/projects/idc-adversarial-robustness/">
+        <img src="https://img.shields.io/badge/CASE%20STUDY%20%E2%86%97-2563EB?style=for-the-badge" alt="Case Study">
       </a>
     </td>
     <td width="42%" valign="middle" align="center">
@@ -411,6 +441,7 @@
 </table>
 
 ### 🔬 Applied AI Research Lab
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -425,11 +456,12 @@
         <li>PyTorch &amp; NLP prototyping</li>
         <li>Reproducible experiment layout</li>
       </ul>
-      <p>
-        <code>PyTorch</code> <code>NLP</code> <code>Research</code>
-      </p>
+      <p><code>PyTorch</code> <code>NLP</code> <code>Research</code></p>
       <a href="https://github.com/hyuntaepark-gh/Applied-AI-Research-Lab">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+      <a href="https://hyuntaepark-gh.github.io/projects/applied-ai-research-lab/">
+        <img src="https://img.shields.io/badge/CASE%20STUDY%20%E2%86%97-2563EB?style=for-the-badge" alt="Case Study">
       </a>
     </td>
     <td width="42%" valign="middle" align="center">
@@ -450,6 +482,7 @@
 <br>
 
 ### 📉 Churn Decision Analytics
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -468,6 +501,9 @@
       <a href="https://github.com/hyuntaepark-gh/Customer-Churn-Decision-Analytics">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
+      <a href="https://hyuntaepark-gh.github.io/projects/customer-churn-decision-analytics/">
+        <img src="https://img.shields.io/badge/CASE%20STUDY%20%E2%86%97-2563EB?style=for-the-badge" alt="Case Study">
+      </a>
     </td>
     <td width="42%" valign="middle" align="center">
       <a href="https://github.com/hyuntaepark-gh/Customer-Churn-Decision-Analytics">
@@ -478,6 +514,7 @@
 </table>
 
 ### 🛒 Olist SQL Analytics
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -492,9 +529,13 @@
         <li>Cohort &amp; conversion funnels</li>
         <li>Fulfillment delay &amp; SLA tracking</li>
       </ul>
+      <p><strong>Analytical scope:</strong> An 8-table relational schema and a 23-cohort retention visualization, with SQL-based funnel and fulfillment analysis.</p>
       <p><code>PostgreSQL</code> <code>SQL</code></p>
       <a href="https://github.com/hyuntaepark-gh/Olist-SQL-Analytics">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+      <a href="https://hyuntaepark-gh.github.io/projects/olist-sql-analytics/">
+        <img src="https://img.shields.io/badge/CASE%20STUDY%20%E2%86%97-2563EB?style=for-the-badge" alt="Case Study">
       </a>
     </td>
     <td width="42%" valign="middle" align="center">
@@ -506,6 +547,7 @@
 </table>
 
 ### ☁️ AWS SQL Database Analytics
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -524,6 +566,9 @@
       <a href="https://github.com/hyuntaepark-gh/AWS-SQL-Database-Analytics">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
+      <a href="https://hyuntaepark-gh.github.io/projects/aws-sql-database-analytics/">
+        <img src="https://img.shields.io/badge/CASE%20STUDY%20%E2%86%97-2563EB?style=for-the-badge" alt="Case Study">
+      </a>
     </td>
     <td width="42%" valign="middle" align="center">
       <a href="https://github.com/hyuntaepark-gh/AWS-SQL-Database-Analytics">
@@ -534,6 +579,7 @@
 </table>
 
 ### 📈 Tableau Visualization Projects
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -552,6 +598,9 @@
       <a href="https://github.com/hyuntaepark-gh/Tableau-Visualization-Projects">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
+      <a href="https://hyuntaepark-gh.github.io/projects/tableau-visualization-projects/">
+        <img src="https://img.shields.io/badge/CASE%20STUDY%20%E2%86%97-2563EB?style=for-the-badge" alt="Case Study">
+      </a>
     </td>
     <td width="42%" valign="middle" align="center">
       <a href="https://github.com/hyuntaepark-gh/Tableau-Visualization-Projects">
@@ -562,6 +611,7 @@
 </table>
 
 ### 🏢 SAP S/4HANA Labs
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -579,6 +629,9 @@
       <p><code>SAP</code> <code>ERP</code></p>
       <a href="https://github.com/hyuntaepark-gh/SAP-S4HANA-Labs">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+      <a href="https://hyuntaepark-gh.github.io/projects/sap-s4hana-labs/">
+        <img src="https://img.shields.io/badge/CASE%20STUDY%20%E2%86%97-2563EB?style=for-the-badge" alt="Case Study">
       </a>
     </td>
     <td width="42%" valign="middle" align="center">
@@ -599,6 +652,7 @@
 <br>
 
 ### ✈️ JFK Flight Delay Analysis
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -616,6 +670,9 @@
       <a href="https://github.com/hyuntaepark-gh/JFK-Airport-Flight-Delay-Analysis">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
+      <a href="https://hyuntaepark-gh.github.io/projects/jfk-airport-flight-delay-analysis/">
+        <img src="https://img.shields.io/badge/CASE%20STUDY%20%E2%86%97-2563EB?style=for-the-badge" alt="Case Study">
+      </a>
     </td>
     <td width="42%" valign="middle" align="center">
       <a href="https://github.com/hyuntaepark-gh/JFK-Airport-Flight-Delay-Analysis">
@@ -626,6 +683,7 @@
 </table>
 
 ### ₿ Bitcoin Price Regression
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -643,6 +701,9 @@
       <a href="https://github.com/hyuntaepark-gh/Bitcoin-Price-Regression-Analysis">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
       </a>
+      <a href="https://hyuntaepark-gh.github.io/projects/bitcoin-price-regression/">
+        <img src="https://img.shields.io/badge/CASE%20STUDY%20%E2%86%97-2563EB?style=for-the-badge" alt="Case Study">
+      </a>
     </td>
     <td width="42%" valign="middle" align="center">
       <a href="https://github.com/hyuntaepark-gh/Bitcoin-Price-Regression-Analysis">
@@ -653,6 +714,7 @@
 </table>
 
 ### ⚾ Moneyball Analysis
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -669,6 +731,9 @@
       <p><code>Sabermetrics</code> <code>Analytics</code></p>
       <a href="https://github.com/hyuntaepark-gh/Moneyball-Analysis">
         <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+      <a href="https://hyuntaepark-gh.github.io/projects/moneyball-analysis/">
+        <img src="https://img.shields.io/badge/CASE%20STUDY%20%E2%86%97-2563EB?style=for-the-badge" alt="Case Study">
       </a>
     </td>
     <td width="42%" valign="middle" align="center">
