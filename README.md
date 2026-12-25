@@ -2,37 +2,22 @@
 
 <p>
   <a href="https://hyuntaepark-gh.github.io/">
-    <img
-      src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=flat&logo=googlechrome&logoColor=white"
-      alt="Portfolio"
-      height="32">
+    <img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" height="32">
   </a>
   &nbsp;&nbsp;&nbsp;
-
   <a href="https://www.linkedin.com/in/hyuntae-park-in">
-    <img
-      src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzSDVjLTEuMSAwLTIgLjktMiAydjE0YzAgMS4xLjkgMiAyIDJoMTRjMS4xIDAgMi0uOSAyLTJWNWMwLTEuMS0uOS0yLTItMnpNOCAxOUg1VjloM3YxMHptLTEuNS0xMS4zYy0xIDAtMS44LS44LTEuOC0xLjhTODUuNiA0LjEgNi41IDQuMWMxLjggMCAxLjguOCAxLjggMS44IDAgMS0uOCAxLjgtMS44IDEuOHpNMTkgMTloLTN2LTUuNmMwLTEuMyAwLTMtMS44LTMtMS44IDAtMi4xIDEuNC0yLjEgMi45VjE5aC0zVjl2M2MuNC0uOCAxLjUtMiAzLjEtMiAzLjMgMCAzLjkgMi4yIDMuOSA1VjE5eiIvPjwvc3ZnPg=="
-      alt="LinkedIn"
-      height="32">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzSDVjLTEuMSAwLTIgLjktMiAydjE0YzAgMS4xLjkgMiAyIDJoMTRjMS4xIDAgMi0uOSAyLTJWNWMwLTEuMS0uOS0yLTItMnpNOCAxOUg1VjloM3YxMHptLTEuNS0xMS4zYy0xIDAtMS44LS44LTEuOC0xLjhTODUuNiA0LjEgNi41IDQuMWMxLjggMCAxLjguOCAxLjggMS44IDAgMS0uOCAxLjgtMS44IDEuOHpNMTkgMTloLTN2LTUuNmMwLTEuMyAwLTMtMS44LTMtMS44IDAtMi4xIDEuNC0yLjEgMi45VjE5aC0zVjl2M2MuNC0uOCAxLjUtMiAzLjEtMiAzLjMgMCAzLjkgMi4yIDMuOSA1VjE5eiIvPjwvc3ZnPg==" alt="LinkedIn" height="32">
   </a>
   &nbsp;&nbsp;&nbsp;
-
   <a href="mailto:hyuntae.park.j@gmail.com">
-    <img
-      src="https://img.shields.io/badge/GMAIL-EA4335?style=flat&logo=gmail&logoColor=white"
-      alt="Gmail"
-      height="32">
+    <img src="https://img.shields.io/badge/GMAIL-EA4335?style=flat&logo=gmail&logoColor=white" alt="Gmail" height="32">
   </a>
 </p>
 
 <br>
 
 <p>
-  <img
-    src="./img/rutgers-logo.png"
-    height="38"
-    alt="Rutgers University"
-    align="middle">
+  <img src="./img/rutgers-logo.png" height="38" alt="Rutgers University" align="middle">
   &nbsp;
   <strong>Rutgers University</strong>
   &nbsp;—&nbsp;
@@ -40,11 +25,7 @@
 
   <br>
 
-  <img
-    src="./img/baruch-logo.png"
-    height="38"
-    alt="Baruch College"
-    align="middle">
+  <img src="./img/baruch-logo.png" height="38" alt="Baruch College" align="middle">
   &nbsp;
   <strong>Baruch College</strong>
   &nbsp;—&nbsp;
@@ -75,6 +56,7 @@
 ## 🔧 Skills &amp; Tools
 
 ### Programming &amp; Analytics
+
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="26" alt="Python" align="middle"> <strong>Python</strong>&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="26" alt="SQL" align="middle"> <strong>SQL</strong>&nbsp;&nbsp;&nbsp;
@@ -85,12 +67,14 @@
 </p>
 
 ### AI &amp; ML
+
 <p>
   <img src="./img/openai-logo.png" height="26" alt="OpenAI" align="middle"> <strong>LLM / OpenAI</strong>&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" height="26" alt="PyTorch" align="middle"> <strong>PyTorch</strong>
 </p>
 
 ### Data Engineering &amp; Development
+
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="26" alt="PostgreSQL" align="middle"> <strong>PostgreSQL</strong>&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="26" alt="MySQL" align="middle"> <strong>MySQL</strong>&nbsp;&nbsp;&nbsp;
@@ -101,6 +85,7 @@
 </p>
 
 ### Cloud &amp; BI
+
 <p>
   <img src="./img/aws-logo.png" height="26" alt="AWS" align="middle"> <strong>AWS</strong>&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/render/46E3B7" height="26" alt="Render" align="middle"> <strong>Render</strong>&nbsp;&nbsp;&nbsp;
@@ -111,6 +96,7 @@
 </p>
 
 ### Enterprise &amp; Development Tools
+
 <p>
   <img src="https://cdn.simpleicons.org/sap/0FAAFF" height="26" alt="SAP" align="middle"> <strong>SAP S/4HANA</strong>&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/quickbooks/2CA01C" height="26" alt="QuickBooks" align="middle"> <strong>QuickBooks</strong>&nbsp;&nbsp;&nbsp;
@@ -126,6 +112,7 @@
 ---
 
 ### ⚾ Baseball Live Analytics
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -159,6 +146,7 @@
 ---
 
 ### 🏭 Warehouse Shipment Forecasting
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -189,6 +177,7 @@
 ---
 
 ### 🗄️ End-to-End Retail Data Warehouse
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -221,6 +210,7 @@
 ---
 
 ### 🧠 AI Executive KPI Intelligence Micro-SaaS
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -254,6 +244,7 @@
 ---
 
 ### 🔬 Advanced LLM Scientific Research System
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -290,6 +281,7 @@
 <br>
 
 ### 🛡️ Malware Guard AI
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -320,6 +312,7 @@
 </table>
 
 ### ⚾ MLB Statcast Analytics
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -348,6 +341,7 @@
 </table>
 
 ### ⚽ EPL Team Style Analysis &amp; Match Prediction
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -377,7 +371,39 @@
   </tr>
 </table>
 
+### 🧬 IDC Adversarial Robustness
+
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/ADVERSARIAL%20ML-1D4ED8?style=flat-square" alt="Adversarial ML">
+        <img src="https://img.shields.io/badge/INDEPENDENT%20PROJECT-6D28D9?style=flat-square" alt="Independent Project">
+        <img src="https://img.shields.io/badge/2026-15803D?style=flat-square" alt="2026">
+      </p>
+      <p>Adversarial robustness evaluation for IDC image classification, examining model reliability under FGSM and PGD attacks.</p>
+      <ul>
+        <li>Clean vs. adversarial accuracy and IDC+ recall evaluation</li>
+        <li>Attack-strength and false-negative rate analysis across models</li>
+        <li>Robustness and inference latency trade-offs</li>
+      </ul>
+      <p>
+        <code>Adversarial ML</code> <code>CNN</code> <code>FGSM</code> <code>PGD</code> <code>Model Evaluation</code>
+      </p>
+      <a href="https://github.com/hyuntaepark-gh/IDC-Adversarial-Robustness">
+        <img src="https://img.shields.io/badge/REPOSITORY%20%E2%86%97-111827?style=for-the-badge" alt="Repository">
+      </a>
+    </td>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/hyuntaepark-gh/IDC-Adversarial-Robustness">
+        <img src="https://raw.githubusercontent.com/hyuntaepark-gh/IDC-Adversarial-Robustness/main/images/FINAL_RESULTS_OVERVIEW.png" width="100%" alt="IDC Adversarial Robustness Final Results Overview">
+      </a>
+    </td>
+  </tr>
+</table>
+
 ### 🔬 Applied AI Research Lab
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -417,6 +443,7 @@
 <br>
 
 ### 📉 Churn Decision Analytics
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -445,6 +472,7 @@
 </table>
 
 ### 🛒 Olist SQL Analytics
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -473,6 +501,7 @@
 </table>
 
 ### ☁️ AWS SQL Database Analytics
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -501,6 +530,7 @@
 </table>
 
 ### 📈 Tableau Visualization Projects
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -529,6 +559,7 @@
 </table>
 
 ### 🏢 SAP S/4HANA Labs
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -566,6 +597,7 @@
 <br>
 
 ### ✈️ JFK Flight Delay Analysis
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -593,6 +625,7 @@
 </table>
 
 ### ₿ Bitcoin Price Regression
+
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -620,6 +653,7 @@
 </table>
 
 ### ⚾ Moneyball Analysis
+
 <table>
   <tr>
     <td width="58%" valign="top">
